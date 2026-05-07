@@ -1,0 +1,3284 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Книга</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  font-family: monospace;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+#book {
+  width: 300px;
+  padding: 2px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  word-break: break-all;
+  padding-bottom: 160px;
+}
+
+.nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-top: 2px solid black;
+  padding: 5px;
+  font-family: monospace;
+  font-size: 12px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+.nav a {
+  display: inline-block;
+  text-decoration: none;
+  color: blue;
+  margin: 3px;
+  padding: 2px 5px;
+  border: 1px solid #ccc;
+}
+</style>
+
+</head>
+<body>
+</div>
+
+<div style="font-family:monospace;">
+  <a href="#s88">88. Дом. Электричество</a><br>
+  <a href="#s89">89. Дом. Дверь. Замок</a><br>
+  <a href="#s90">90. Загородный дом. Дом в деревне</a><br>
+  <a href="#s91">91. Особняк. Вилла</a><br>
+  <a href="#s92">92. Замок. Дворец</a><br>
+  <a href="#s93">93. Квартира</a><br>
+  <a href="#s94">94. Квартира. Уборка</a><br>
+  <a href="#s95">95. Мебель. Интерьер</a><br>
+  <a href="#s96">96. Постельные принадлежности</a><br>
+  <a href="#s97">97. Кухня</a><br>
+  <a href="#s98">98. Ванная комната</a><br>
+  <a href="#s99">99. Бытовая техника</a><br>
+  <a href="#s100">100. Ремонт</a><br>
+  <a href="#s101">101. Водопровод</a><br>
+  <a href="#s102">102. Пожар</a><br>
+  <a href="#s103">103. Офис. Работа в офисе</a><br>
+  <a href="#s104">104. Работа. Бизнес-процессы-1</a><br>
+  <a href="#s105">105. Работа. Бизнес-процессы-2</a><br>
+  <a href="#s106">106. Производство</a><br>
+  <a href="#s107">107. Контракт</a><br>
+  <a href="#s108">108. Импорт-Экспорт</a><br>
+  <a href="#s109">109. Финансы</a><br>
+  <a href="#s110">110. Маркетинг</a><br>
+  <a href="#s111">111. Реклама</a><br>
+  <a href="#s112">112. Банк</a><br>
+  <a href="#s113">113. Телефон. Общение</a><br>
+  <a href="#s114">114. Телефон. Мобильный</a><br>
+  <a href="#s115">115. Канцелярские принадлежности</a><br>
+  <a href="#s116">116. Документы</a><br>
+  <a href="#s117">117. Отрасли бизнеса</a><br>
+  <a href="#s118">118. Выставка</a><br>
+  <a href="#s119">119. Средства массовой информации</a><br>
+  <a href="#s120">120. Сельское хозяйство</a><br>
+  <a href="#s121">121. Стройка</a><br>
+  <a href="#s122">122. Наука. Исследования</a><br>
+  <a href="#s123">123. Поиск работы. Увольнение</a><br>
+  <a href="#s124">124. Люди в бизнесе</a><br>
+  <a href="#s125">125. Профессии в сфере услуг</a><br>
+  <a href="#s126">126. Военные профессии</a><br>
+  <a href="#s127">127. Госслужащие</a><br>
+  <a href="#s128">128. Профессии в сельском хозяйстве</a><br>
+  <a href="#s129">129. Профессии в искусстве</a><br>
+  <a href="#s130">130. Профессии разные</a><br>
+  <a href="#s131">131. Занятия. Соцположение</a><br>
+  <a href="#s132">132. Виды спорта-1</a><br>
+  <a href="#s133">133. Виды спорта-2</a><br>
+  <a href="#s134">134. Спортивный зал</a><br>
+  <a href="#s135">135. Хоккей</a><br>
+  <a href="#s136">136. Футбол</a><br>
+  <a href="#s137">137. Горные лыжи</a><br>
+  <a href="#s138">138. Теннис. Гольф</a><br>
+  <a href="#s139">139. Шахматы</a><br>
+  <a href="#s140">140. Бокс</a><br>
+  <a href="#s141">141. Спорт. Разное</a><br>
+  <a href="#s142">142. Школа</a><br>
+  <a href="#s143">143. Высшее образование</a><br>
+  <a href="#s144">144. Науки и дисциплины</a><br>
+  <a href="#s145">145. Письмо. Части речи</a><br>
+  <a href="#s146">146. Изучение языков</a><br>
+  <a href="#s147">147. Сказочные персонажи</a><br>
+  <a href="#s148">148. Знаки зодиака</a><br>
+  <a href="#s149">149. Театр</a><br>
+  <a href="#s150">150. Кино</a><br>
+  <a href="#s151">151. Изобразительное искусство</a><br>
+  <a href="#s152">152. Литература. Поэзия</a><br>
+  <a href="#s153">153. Цирк</a><br>
+  <a href="#s154">154. Музыка. Эстрада</a><br>
+  <a href="#s155">155. Турпоездка</a><br>
+  <a href="#s156">156. Гостиница</a><br>
+  <a href="#s157">157. Книга. Чтение</a><br>
+  <a href="#s158">158. Охота. Рыбалка</a><br>
+  <a href="#s159">159. Игры. Бильярд</a><br>
+  <a href="#s160">160. Игры. Карты</a><br>
+  <a href="#s161">161. Казино</a><br>
+  <a href="#s162">162. Отдых. Игры. Разное</a><br>
+  <a href="#s163">163. Фотография</a><br>
+  <a href="#s164">164. Пляж</a><br>
+  <a href="#s165">165. Компьютер</a><br>
+  <a href="#s166">166. Интернет. E-mail</a><br>
+  <a href="#s167">167. Электричество</a><br>
+  <a href="#s168">168. Инструменты</a><br>
+  <a href="#s169">169. Самолёт</a><br>
+  <a href="#s170">170. Поезд</a><br>
+  <a href="#s171">171. Корабль</a><br>
+  <a href="#s172">172. Аэропорт</a><br>
+  <a href="#s173">173. Велосипед. Мотоцикл</a><br>
+  <a href="#s174">174. Автомобиль. Виды</a><br>
+  <a href="#s175">175. Автомобиль. Кузов</a><br>
+  <a href="#s176">176. Автомобиль. Салон</a><br>
+  <a href="#s177">177. Автомобиль. Двигатель</a><br>
+  <a href="#s178">178. Автомобиль. Авария. Ремонт</a><br>
+  <a href="#s179">179. Автомобиль. Дорога</a><br>
+  <br>
+  <hr>
+  <br>
+</div>
+
+<div id="book">
+основные понятия | часть 1<br>
+<span id="s1">1. Местоимения</span><br>
+<span id="s89">89. Дом. Дверь. Замок</span><br>
+дверь porte (f)<br>
+ворота portail (m)<br>
+ручка (дверная) poignée (f)<br>
+отпереть déverrouiller (vt)<br>
+открывать ouvrir (vt)<br>
+закрывать fermer (vt)<br>
+ключ clé, clef (f)<br>
+связка (ключей) trousseau (m), jeu (m)<br>
+скрипеть grincer (vi)<br>
+скрип grincement (m)<br>
+петля (дверная) gond (m)<br>
+коврик paillasson (m)<br>
+замок (дверной ~) serrure (f)<br>
+замочная скважина trou (m) de la serrure<br>
+засов verrou (m)<br>
+задвижка loquet (m)<br>
+навесной замок cadenas (m)<br>
+звонить sonner (vi)<br>
+звонок (звук) sonnerie (f)<br>
+звонок (прибор) sonnette (f)<br>
+кнопка (звонка) bouton (m)<br>
+стук (в дверь) coups (m pl) à la porte<br>
+стучать frapper (vi)<br>
+код code (m)<br>
+кодовый замок serrure (f) à combinaison<br>
+домофон interphone (m)<br>
+номер numéro (m)<br>
+табличка plaque (f) de porte<br>
+глазок judas (m)<br>
+<br>
+<span id="s90">90. Загородный дом. Дом в деревне</span><br>
+деревня village (m)<br>
+огород potager (m)<br>
+забор palissade (f)<br>
+изгородь clôture (f)<br>
+калитка portillon (m)<br>
+амбар grange (f)<br>
+погреб cave (f)<br>
+сарай abri (m) de jardin<br>
+колодец puits (m)<br>
+печь (предмет) poêle (m)<br>
+топить печь chauffer le poêle<br>
+дрова bois (m) de chauffage<br>
+полено bûche (f)<br>
+веранда véranda (f)<br>
+терраса terrasse (f)<br>
+крыльцо perron (m)<br>
+качели balançoire (f)<br>
+загородный дом maison (f) de campagne<br>
+вилла villa (f)<br>
+<br>
+<span id="s91">91. Особняк. Вилла</span><br>
+крыло (здания) aile (f)<br>
+сад jardin (m)<br>
+парк parc (m)<br>
+оранжерея serre (f) tropicale<br>
+ухаживать (за садом) s'occuper de …<br>
+бассейн piscine (f)<br>
+тренажёрный зал salle (f) de gym<br>
+теннисный корт court (m) de tennis<br>
+кинотеатр salle (f) de cinéma<br>
+гараж garage (m)<br>
+частная собственность propriété (f) privée<br>
+частные владения terrain (m) privé<br>
+предупреждение avertissement (m)<br>
+предупреждающая надпись panneau (m) d'avertissement<br>
+охрана sécurité (f)<br>
+охранник agent (m) de sécurité<br>
+сигнализация alarme (f) antivol<br>
+<br>
+<span id="s92">92. Замок. Дворец</span><br>
+зáмок château (m)<br>
+дворец palais (m)<br>
+крепость forteresse (f)<br>
+стена (крепостная) muraille (f)<br>
+башня tour (f)<br>
+главная башня donjon (m)<br>
+подъёмная решётка herse (f)<br>
+подземный ход souterrain (m)<br>
+ров douve (f)<br>
+цепь chaîne (f)<br>
+бойница meurtrière (f)<br>
+великолепный magnifique (adj)<br>
+величественный majestueux (adj)<br>
+неприступный inaccessible (adj)<br>
+средневековый médiéval (adj)<br>
+<br>
+<span id="s93">93. Квартира</span><br>
+квартира appartement (m)<br>
+комната chambre (f)<br>
+спальня chambre (f) à coucher<br>
+столовая (комната) salle (f) à manger<br>
+гостиная salon (m)<br>
+кабинет bureau (m)<br>
+прихожая antichambre (f)<br>
+ванная комната salle (f) de bains<br>
+туалет toilettes (f pl)<br>
+потолок plafond (m)<br>
+пол plancher (m)<br>
+угол (комнаты) coin (m)<br>
+<br>
+<span id="s94">94. Квартира. Уборка</span><br>
+убирать (~ квартиру) faire le ménage<br>
+убирать (в шкаф и т.п.) ranger (vt)<br>
+пыль poussière (f)<br>
+пыльный poussiéreux (adj)<br>
+вытирать пыль essuyer la poussière<br>
+пылесос aspirateur (m)<br>
+пылесосить passer l'aspirateur<br>
+подметать balayer (vt)<br>
+мусор (сор) balayures (m pl)<br>
+порядок (в комнате) ordre (m)<br>
+беспорядок désordre (m)<br>
+швабра balai (m) à franges<br>
+тряпка torchon (m)<br>
+веник balayette (f)<br>
+совок для мусора pelle (f) à ordures<br>
+<br>
+<span id="s95">95. Мебель. Интерьер</span><br>
+мебель meubles (m pl)<br>
+стол table (f)<br>
+стул chaise (f)<br>
+кровать lit (m)<br>
+диван canapé (m)<br>
+кресло fauteuil (m)<br>
+шкаф (книжный) bibliothèque (f)<br>
+полка (для книг) rayon (m)<br>
+этажерка étagère (f)<br>
+шкаф (для одежды) armoire (f)<br>
+вешалка (на стене) patère (f)<br>
+вешалка (стойка) portemanteau (m)<br>
+комод commode (f)<br>
+журнальный столик table (f) basse<br>
+зеркало miroir (m)<br>
+ковёр tapis (m)<br>
+коврик petit tapis (m)<br>
+камин cheminée (f)<br>
+свеча bougie (f)<br>
+подсвечник chandelier (m)<br>
+шторы rideaux (m pl)<br>
+обои papier (m) peint<br>
+жалюзи jalousies (f pl)<br>
+настольная лампа lampe (f) de table<br>
+светильник (на стене) applique (f)<br>
+торшер lampadaire (m)<br>
+люстра lustre (m)<br>
+ножка (стола, стула) pied (m)<br>
+подлокотник accoudoir (m)<br>
+спинка (стула и т.п.) dossier (m)<br>
+ящик (стола) tiroir (m)<br>
+<br>
+<span id="s96">96. Постельные принадлежности</span><br>
+постельное бельё linge (m) de lit<br>
+подушка oreiller (m)<br>
+наволочка taie (f) d'oreiller<br>
+одеяло couverture (f)<br>
+простыня drap (m)<br>
+покрывало couvre-lit (m)<br>
+<br>
+<span id="s97">97. Кухня</span><br>
+кухня (помещение) cuisine (f)<br>
+газ gaz (m)<br>
+плита газовая cuisinière (f) à gaz<br>
+плита электрическая cuisinière (f) électrique<br>
+духовка four (m)<br>
+микроволновая печь four (m) micro-ondes<br>
+холодильник réfrigérateur (m)<br>
+морозильник congélateur (m)<br>
+посудомоечная машина lave-vaisselle (m)<br>
+мясорубка hachoir (m)<br>
+соковыжималка centrifugeuse (f)<br>
+тостер grille-pain (m)<br>
+миксер batteur (m)<br>
+кофеварка machine (f) à café<br>
+кофейник cafetière (f)<br>
+кофемолка moulin (m) à café<br>
+чайник (для кипятка) bouilloire (f)<br>
+чайник (для заварки) théière (f)<br>
+крышка (чайника и т.п.) couvercle (m)<br>
+ситечко (для чая) passoire (f) à thé<br>
+ложка cuillère (f)<br>
+чайная ложка petite cuillère (f)<br>
+столовая ложка cuillère (f) à soupe<br>
+вилка fourchette (f)<br>
+нож couteau (m)<br>
+посуда vaisselle (f)<br>
+тарелка assiette (f)<br>
+блюдце soucoupe (f)<br>
+рюмка (стопка) verre (m) à shot<br>
+стакан verre (m)<br>
+чашка tasse (f)<br>
+сахарница sucrier (m)<br>
+солонка salière (f)<br>
+перечница poivrière (f)<br>
+маслёнка beurrier (m)<br>
+кастрюля casserole (f)<br>
+сковородка poêle (f)<br>
+половник louche (f)<br>
+дуршлаг passoire (f)<br>
+поднос plateau (m)<br>
+бутылка bouteille (f)<br>
+банка (стеклянная) bocal (m)<br>
+банка (жестяная) boîte (f) en fer-blanc<br>
+открывалка (для бутылок) ouvre-bouteille (m)<br>
+открывалка (для консервов) ouvre-boîte (m)<br>
+штопор tire-bouchon (m)<br>
+фильтр filtre (m)<br>
+фильтровать filtrer (vt)<br>
+мусор (отходы) ordures (f pl)<br>
+мусорное ведро poubelle (f)<br>
+<br>
+<span id="s98">98. Ванная комната</span><br>
+ванная комната salle (f) de bains<br>
+вода eau (f)<br>
+кран robinet (m)<br>
+горячая вода eau (f) chaude<br>
+холодная вода eau (f) froide<br>
+зубная паста dentifrice (m)<br>
+чистить зубы se brosser les dents<br>
+зубная щётка brosse (f) à dents<br>
+бриться se raser (vp)<br>
+пена для бритья mousse (f) à raser<br>
+бритва rasoir (m)<br>
+мыть laver (vt)<br>
+мыться se laver (vp)<br>
+душ douche (f)<br>
+принимать душ prendre une douche<br>
+ванна baignoire (f)<br>
+унитаз cuvette (f)<br>
+раковина lavabo (m)<br>
+мыло savon (m)<br>
+мыльница porte-savon (m)<br>
+губка éponge (f)<br>
+шампунь shampooing (m)<br>
+полотенце serviette (f)<br>
+халат (махровый) peignoir (m) de bain<br>
+стирка lessive (f)<br>
+стиральная машина machine (f) à laver<br>
+стирать бельё faire la lessive<br>
+стиральный порошок lessive (f)<br>
+<br>
+<span id="s99">99. Бытовая техника</span><br>
+телевизор télé (f)<br>
+магнитофон magnétophone (m)<br>
+видеомагнитофон magnétoscope (m)<br>
+приёмник radio (f)<br>
+плеер lecteur (m)<br>
+видеопроектор vidéoprojecteur (m)<br>
+домашний кинотеатр home cinéma (m)<br>
+проигрыватель DVD lecteur DVD (m)<br>
+усилитель amplificateur (m)<br>
+игровая приставка console (f) de jeux<br>
+видеокамера caméscope (m)<br>
+фотоаппарат appareil (m) photo<br>
+цифровой фотоаппарат appareil (m) photo numérique<br>
+пылесос aspirateur (m)<br>
+утюг fer (m) à repasser<br>
+гладильная доска planche (f) à repasser<br>
+телефон téléphone (m)<br>
+мобильный телефон portable (m)<br>
+машинка (пишущая) machine (f) à écrire<br>
+машинка (швейная) machine (f) à coudre<br>
+микрофон micro (m)<br>
+наушники écouteurs (m pl)<br>
+пульт télécommande (f)<br>
+компакт-диск CD (m)<br>
+кассета cassette (f)<br>
+пластинка (муз.) disque (m) vinyle<br>
+<br>
+<span id="s100">100. Ремонт</span><br>
+ремонт rénovation (f)<br>
+делать ремонт faire la rénovation<br>
+ремонтировать réparer (vt)<br>
+приводить в порядок remettre en ordre<br>
+переделывать refaire (vt)<br>
+краска peinture (f)<br>
+красить peindre (vt)<br>
+маляр peintre (m) en bâtiment<br>
+кисть pinceau (m)<br>
+побелка (материал) chaux (f)<br>
+белить blanchir à la chaux<br>
+обои papier (m) peint<br>
+оклеить обоями tapisser (vt)<br>
+лак (для пола и т.п.) vernis (m)<br>
+покрывать лаком vernir (vt)<br>
+<br>
+<span id="s101">101. Водопровод</span><br>
+вода eau (f)<br>
+горячая вода eau (f) chaude<br>
+холодная вода eau (f) froide<br>
+кран robinet (m)<br>
+капля goutte (f)<br>
+капать goutter (vi)<br>
+течь (протекать) fuir (vi)<br>
+течь (утечка) fuite (f)<br>
+лужа (на полу и т.п.) flaque (f)<br>
+труба tuyau (m)<br>
+вентиль valve (f)<br>
+засориться (о трубе) se boucher (vp)<br>
+инструменты outils (m pl)<br>
+разводной ключ clé (f) réglable<br>
+открутить dévisser (vt)<br>
+закрутить visser (vt)<br>
+прочищать déboucher (vt)<br>
+сантехник plombier (m)<br>
+подвал sous-sol (m)<br>
+канализация égouts (m pl)<br>
+<br>
+<span id="s102">102. Пожар</span><br>
+огонь feu (m)<br>
+пламя flamme (f)<br>
+искра étincelle (f)<br>
+дым fumée (f)<br>
+факел flambeau (f)<br>
+костёр feu (m) de bois<br>
+бензин essence (f)<br>
+керосин kérosène (m)<br>
+горючий inflammable (adj)<br>
+взрывоопасный explosif (adj)<br>
+НЕ КУРИТЬ! DÉFENSE DE FUMER<br>
+безопасность sécurité (f)<br>
+опасность danger (m)<br>
+опасный dangereux (adj)<br>
+загореться prendre feu<br>
+взрыв explosion (f)<br>
+поджечь mettre feu<br>
+поджигатель incendiaire (m)<br>
+поджог incendie (m) prémédité<br>
+пылать flamboyer (vi)<br>
+гореть brûler (vi)<br>
+сгореть brûler complètement<br>
+вызвать пожарных appeler les pompiers<br>
+пожарный pompier (m)<br>
+пожарная машина voiture (f) de pompiers<br>
+пожарная команда sapeurs-pompiers (m pl)<br>
+выдвижная лестница échelle (f) des pompiers<br>
+шланг tuyau (m) d'incendie<br>
+огнетушитель extincteur (m)<br>
+каска casque (m)<br>
+сирена sirène (f)<br>
+кричать crier (vi)<br>
+звать на помощь appeler au secours<br>
+спасатель secouriste (m)<br>
+спасать sauver (vt)<br>
+приехать venir (vi)<br>
+тушить éteindre (vt)<br>
+вода eau (f)<br>
+песок sable (m)<br>
+руины ruines (f pl)<br>
+рухнуть tomber en ruine<br>
+обвалиться s'écrouler (vp)<br>
+обрушиться s'effondrer (vp)<br>
+обломок morceau (m)<br>
+пепел cendre (f)<br>
+задохнуться mourir étouffé<br>
+погибнуть périr (vi)<br>
+<br>
+<span id="s103">103. Офис. Работа в офисе</span><br>
+офис bureau (m)<br>
+кабинет (на работе) bureau (m)<br>
+ресепшн accueil (m)<br>
+секретарь secrétaire (m)<br>
+секретарь (женщина) secrétaire (f)<br>
+директор directeur (m)<br>
+менеджер manager (m)<br>
+бухгалтер comptable (m)<br>
+сотрудник collaborateur (m)<br>
+мебель meubles (m pl)<br>
+стол bureau (m)<br>
+кресло fauteuil (m)<br>
+тумбочка classeur (m) à tiroirs<br>
+вешалка (стойка) portemanteau (m)<br>
+компьютер ordinateur (m)<br>
+принтер imprimante (f)<br>
+факс fax (m)<br>
+копировальный аппарат copieuse (f)<br>
+бумага papier (m)<br>
+канцтовары papeterie (f)<br>
+коврик для мыши tapis (m) de souris<br>
+лист (бумаги и т.п.) feuille (f)<br>
+папка classeur (m)<br>
+каталог catalogue (m)<br>
+справочник annuaire (m)<br>
+документация documents (m pl)<br>
+брошюра brochure (f)<br>
+листовка prospectus (m)<br>
+образец échantillon (m)<br>
+тренинг formation (f)<br>
+совещание réunion (f)<br>
+перерыв на обед pause (f) déjeuner<br>
+делать копию faire une copie<br>
+размножить faire des copies<br>
+получать факс recevoir un fax<br>
+отправлять факс envoyer un fax<br>
+позвонить téléphoner, appeler<br>
+ответить répondre (vi, vt)<br>
+соединить (по телефону) passer (vt)<br>
+назначать (встречу) fixer (vt)<br>
+демонстрировать montrer (vt)<br>
+отсутствовать être absent<br>
+пропуск (отсутствие) absence (f)<br>
+<br>
+<span id="s104">104. Работа. Бизнес-процессы - 1</span><br>
+дело, бизнес affaire (f)<br>
+дело (занятие) métier (m)<br>
+фирма firme (f), société (f)<br>
+компания compagnie (f)<br>
+корпорация corporation (f)<br>
+предприятие entreprise (f)<br>
+агентство agence (f)<br>
+договор accord (m)<br>
+контракт contrat (m)<br>
+сделка marché (m)<br>
+заказ commande (f)<br>
+условие (договора) terme (m)<br>
+оптом en gros (adv)<br>
+оптовый en gros (adj)<br>
+продажа оптом vente (f) en gros<br>
+розничный au détail (adj)<br>
+продажа в розницу vente (f) au détail<br>
+конкурент concurrent (m)<br>
+конкуренция concurrence (f)<br>
+конкурировать concurrencer (vt)<br>
+партнёр (соучредитель) associé (m)<br>
+партнёрство partenariat (m)<br>
+кризис crise (f)<br>
+банкротство faillite (f)<br>
+обанкротиться faire faillite<br>
+трудность difficulté (f)<br>
+проблема problème (m)<br>
+катастрофа (перен.) catastrophe (f)<br>
+экономика économie (f)<br>
+экономический économique (adj)<br>
+экономический спад baisse (f) économique<br>
+цель but (m)<br>
+задача objectif (m)<br>
+торговать faire du commerce<br>
+сеть (дистрибьюторов) réseau (m)<br>
+склад (товары) inventaire (m)<br>
+ассортимент assortiment (m)<br>
+лидер leader (m)<br>
+крупный (о фирме) grand, grande (adj)<br>
+монополия monopole (m)<br>
+теория théorie (f)<br>
+практика pratique (f)<br>
+опыт (знания) expérience (f)<br>
+тенденция tendance (f)<br>
+развитие développement (m)<br>
+<br>
+<span id="s105">105. Работа. Бизнес-процессы - 2</span><br>
+выгода rentabilité (m)<br>
+выгодный rentable (adj)<br>
+делегация délégation (f)<br>
+заработная плата salaire (m)<br>
+исправлять (ошибку) corriger (vt)<br>
+командировка voyage (m) d'affaires<br>
+комиссия commission (f)<br>
+контролировать contrôler (vt)<br>
+конференция conférence (f)<br>
+лицензия licence (f)<br>
+надёжный (партнёр) fiable (adj)<br>
+начинание initiative (f)<br>
+норма (стандарт) norme (f)<br>
+обстоятельство circonstance (f)<br>
+обязанность fonction (f)<br>
+организация (предприятие) entreprise (f)<br>
+организация (процесс) organisation (f)<br>
+организованный organisé (adj)<br>
+отмена annulation (f)<br>
+отменить annuler (vt)<br>
+отчёт rapport (m)<br>
+патент brevet (m)<br>
+патентовать breveter (vt)<br>
+планировать planifier (vt)<br>
+премия prime (f)<br>
+профессиональный professionnel (adj)<br>
+процедура procédure (f)<br>
+рассмотреть (вопрос и т.п.) examiner (vt)<br>
+расчёт (прибыли и т.п.) calcul (m)<br>
+репутация réputation (f)<br>
+риск risque (m)<br>
+руководить (чем-л.) diriger (vt)<br>
+сведения renseignements (m pl)<br>
+собственность propriété (f)<br>
+союз (группа фирм) union (f)<br>
+страхование жизни assurance vie (f)<br>
+страховать assurer (vt)<br>
+страховка assurance (f)<br>
+торги (аукцион) enchères (f pl)<br>
+уведомить notifier (vt)<br>
+управление (процесс) gestion (f)<br>
+услуга service (m)<br>
+форум forum (m)<br>
+функционировать fonctionner (vi)<br>
+этап (работы и т.п.) étape (f)<br>
+юридический juridique (adj)<br>
+юрист juriste (m)<br>
+<br>
+<span id="s106">106. Производство</span><br>
+завод usine (f)<br>
+фабрика fabrique (f)<br>
+цех atelier (m)<br>
+производство (завод и т.п.) site (m) de production<br>
+промышленность industrie (f)<br>
+промышленный industriel (adj)<br>
+тяжелая промышленность industrie (f) lourde<br>
+лёгкая промышленность industrie (f) légère<br>
+продукция produit (m)<br>
+производить produire (vt)<br>
+сырьё matières (f pl) premières<br>
+бригадир chef (m) d'équipe<br>
+бригада équipe (f) d'ouvriers<br>
+рабочий ouvrier (m)<br>
+рабочий день jour (m) ouvrable<br>
+остановка (перерыв) pause (f)<br>
+собрание réunion (f)<br>
+обсуждать discuter (vt)<br>
+план plan (m)<br>
+выполнять план accomplir le plan<br>
+норма выработки norme (f) de production<br>
+качество qualité (f)<br>
+контроль (проверка) contrôle (m)<br>
+контроль качества contrôle (m) qualité<br>
+безопасность труда sécurité (f) de travail<br>
+дисциплина discipline (f)<br>
+нарушение infraction (f)<br>
+нарушать violer (vt)<br>
+забастовка grève (f)<br>
+забастовщик gréviste (m)<br>
+бастовать faire grève<br>
+профсоюз syndicat (m)<br>
+изобретать inventer (vt)<br>
+изобретение invention (f)<br>
+исследование (поиск) recherche (f)<br>
+улучшать améliorer (vt)<br>
+технология technologie (f)<br>
+чертёж dessin (m) technique<br>
+груз charge (f)<br>
+грузчик chargeur (m)<br>
+грузить charger (vt)<br>
+погрузка chargement (m)<br>
+разгружать décharger (vt)<br>
+разгрузка déchargement (m)<br>
+транспорт transport (m)<br>
+транспортная компания compagnie (f) de transport<br>
+транспортировать transporter (vt)<br>
+вагон (товарный) wagon (m) de marchandise<br>
+цистерна citerne (f)<br>
+грузовик camion (m)<br>
+станок machine-outil (f)<br>
+механизм mécanisme (m)<br>
+отходы déchets (m pl)<br>
+упаковка (действие) emballage (f)<br>
+упаковать emballer (vt)<br>
+<br>
+<span id="s107">107. Контракт</span><br>
+контракт contrat (m)<br>
+соглашение accord (m)<br>
+приложение annexe (f)<br>
+заключить контракт signer un contrat<br>
+подпись signature (f)<br>
+подписать signer (vt)<br>
+печать (на документе) cachet (m)<br>
+предмет договора objet (m) du contrat<br>
+пункт (договора) clause (f)<br>
+стороны côtés (m pl)<br>
+юридический адрес adresse (f) légale<br>
+нарушить контракт violer l'accord<br>
+обязательство obligation (f)<br>
+ответственность responsabilité (f)<br>
+форс-мажор force (f) majeure<br>
+спор litige (m)<br>
+штрафные санкции pénalités (f pl)<br>
+<br>
+<span id="s108">108. Импорт-Экспорт</span><br>
+импорт importation (f)<br>
+импортёр importateur (m)<br>
+импортировать importer (vt)<br>
+импортный d'importation<br>
+экспорт exportation (f)<br>
+экспортёр exportateur (m)<br>
+экспортировать exporter (vt)<br>
+экспортный à l'export<br>
+товар marchandise (f)<br>
+партия (груза) lot (m) de marchandises<br>
+вес poids (m)<br>
+объём volume (m)<br>
+кубический метр mètre (m) cube<br>
+производитель producteur (m)<br>
+транспортная компания compagnie (f) de transport<br>
+контейнер container (m)<br>
+граница frontière (f)<br>
+таможня douane (f)<br>
+таможенная пошлина droit (m) de douane<br>
+таможенник douanier (m)<br>
+контрабанда (действия) contrebande (f)<br>
+контрабанда (товары) contrebande (f)<br>
+<br>
+<span id="s109">109. Финансы</span><br>
+акция action (f)<br>
+облигация obligation (f)<br>
+вексель lettre (f) de change<br>
+биржа bourse (f)<br>
+курс акций cours (m) d'actions<br>
+подешеветь baisser (vi)<br>
+подорожать augmenter (vi)<br>
+доля, пай part (f)<br>
+контрольный пакет participation (f) de contrôle<br>
+инвестиции investissements (m pl)<br>
+инвестировать investir (vt)<br>
+процент pour-cent (m)<br>
+проценты (доход) intérêts (m pl)<br>
+прибыль profit (m)<br>
+прибыльный profitable (adj)<br>
+налог impôt (m)<br>
+валюта devise (f)<br>
+национальный national (adj)<br>
+обмен échange (m)<br>
+бухгалтер comptable (m)<br>
+бухгалтерия comptabilité (f)<br>
+банкротство faillite (f)<br>
+крах krach (m)<br>
+разорение ruine (f)<br>
+разориться se ruiner (vp)<br>
+инфляция inflation (f)<br>
+девальвация dévaluation (f)<br>
+капитал capital (m)<br>
+доход revenu (m)<br>
+оборот chiffre (m) d'affaires<br>
+ресурсы ressources (f pl)<br>
+денежные средства moyens (m pl) financiers<br>
+накладные расходы frais (m pl) généraux<br>
+сократить (расходы) réduire (vt)<br>
+<br>
+<span id="s110">110. Маркетинг</span><br>
+маркетинг marketing (m)<br>
+рынок marché (m)<br>
+сегмент рынка segment (m) du marché<br>
+продукт produit (m)<br>
+товар marchandise (f)<br>
+торговая марка, бренд marque (f) de fabrique<br>
+торговая марка marque (f) déposée<br>
+фирменный знак logotype (m)<br>
+логотип logo (m)<br>
+спрос demande (f)<br>
+предложение offre (f)<br>
+потребность besoin (m)<br>
+потребитель consommateur (m)<br>
+анализ analyse (f)<br>
+анализировать analyser (vt)<br>
+позиционирование positionnement (m)<br>
+позиционировать positionner (vt)<br>
+цена prix (m)<br>
+ценовая политика politique (f) des prix<br>
+ценообразование formation (f) des prix<br>
+<br>
+<span id="s111">111. Реклама</span><br>
+реклама publicité (f), pub (f)<br>
+рекламировать faire de la publicité<br>
+бюджет budget (m)<br>
+реклама (объявление) annonce (f), pub (f)<br>
+телереклама publicité (f) à la télévision<br>
+реклама на радио publicité (f) à la radio<br>
+наружная реклама publicité (f) extérieure<br>
+масс медиа mass média (m pl)<br>
+периодическое издание périodique (m)<br>
+имидж image (f)<br>
+лозунг slogan (m)<br>
+девиз devise (f)<br>
+кампания (промоушн ~) campagne (f)<br>
+рекламная кампания campagne (f) publicitaire<br>
+целевая аудитория public (m) cible<br>
+визитная карточка carte (f) de visite<br>
+листовка prospectus (m)<br>
+брошюра brochure (f)<br>
+буклет dépliant (m)<br>
+бюллетень bulletin (m)<br>
+вывеска enseigne (f)<br>
+плакат poster (m)<br>
+рекламный щит panneau-réclame (m)<br>
+<br>
+<span id="s112">112. Банк</span><br>
+банк banque (f)<br>
+отделение agence (f) bancaire<br>
+консультант conseiller (m)<br>
+управляющий gérant (m)<br>
+счёт (в банке) compte (m)<br>
+номер счёта numéro (m) du compte<br>
+текущий счёт compte (m) courant<br>
+накопительный счёт compte (m) sur livret<br>
+открыть счёт ouvrir un compte<br>
+закрыть счёт clôturer le compte<br>
+положить на счёт verser dans le compte<br>
+снять со счёта retirer du compte<br>
+вклад dépôt (m)<br>
+сделать вклад faire un dépôt<br>
+перевод virement (m) bancaire<br>
+сделать перевод faire un transfert<br>
+сумма somme (f)<br>
+Сколько? (о деньгах) Combien?<br>
+подпись signature (f)<br>
+подписать signer (vt)<br>
+кредитная карта carte (f) de crédit<br>
+код code (m)<br>
+номер кредитной карты numéro (m) de carte de crédit<br>
+банкомат distributeur (m)<br>
+чек chèque (m)<br>
+выписать чек faire un chèque<br>
+чековая книжка chéquier (m)<br>
+кредит crédit (m)<br>
+обращаться за кредитом demander un crédit<br>
+брать кредит prendre un crédit<br>
+предоставлять кредит accorder un crédit<br>
+гарантия (залог) gage (m)<br>
+<br>
+<span id="s113">113. Телефон. Общение по телефону</span><br>
+телефон téléphone (m)<br>
+мобильный телефон portable (m)<br>
+автоответчик répondeur (m)<br>
+звонить (по телефону) téléphoner, appeler<br>
+звонок (по телефону) appel (m)<br>
+набрать номер composer le numéro<br>
+Алло! Allô!<br>
+спросить demander (vt)<br>
+ответить répondre (vi, vt)<br>
+слышать entendre (vt)<br>
+хорошо bien (adv)<br>
+плохо mal (adv)<br>
+помехи bruits (m pl)<br>
+трубка (телефонная) récepteur (m)<br>
+снять трубку décrocher (vt)<br>
+положить трубку raccrocher (vi)<br>
+занятый (о линии) occupé (adj)<br>
+звонить (о телефоне) sonner (vi)<br>
+телефонная книга carnet (m) de téléphone<br>
+местный (звонок) local (adj)<br>
+местный звонок appel (m) local<br>
+междугородний interurbain (adj)<br>
+междугородний звонок appel (m) interurbain<br>
+международный international (adj)<br>
+международный звонок appel (m) international<br>
+<br>
+<span id="s114">114. Телефон. Мобильный телефон</span><br>
+мобильный телефон portable (m)<br>
+дисплей écran (m)<br>
+кнопка bouton (m)<br>
+SIM-карта carte SIM (f)<br>
+батарея pile (f)<br>
+разрядиться être déchargé<br>
+зарядное устройство chargeur (m)<br>
+меню menu (m)<br>
+настройки réglages (m pl)<br>
+мелодия mélodie (f)<br>
+выбрать sélectionner (vt)<br>
+калькулятор calculatrice (f)<br>
+автоответчик répondeur (m)<br>
+будильник réveil (m)<br>
+телефонная книга contacts (m pl)<br>
+SMS-сообщение SMS (m)<br>
+абонент abonné (m)<br>
+<br>
+<span id="s115">115. Канцелярские принадлежности</span><br>
+шариковая ручка stylo (m) à bille<br>
+перьевая ручка stylo (m) à plume<br>
+карандаш crayon (m)<br>
+маркер marqueur (m)<br>
+фломастер feutre (m)<br>
+блокнот bloc-notes (m)<br>
+ежедневник agenda (m)<br>
+линейка règle (f)<br>
+калькулятор calculatrice (f)<br>
+ластик gomme (f)<br>
+кнопка punaise (f)<br>
+скрепка trombone (m)<br>
+клей colle (f)<br>
+степлер agrafeuse (f)<br>
+дырокол perforateur (m)<br>
+точилка taille-crayon (m)<br>
+<br>
+<span id="s116">116. Документы. Названия документов</span><br>
+анкета questionnaire (m)<br>
+билет (входной) ticket (m)<br>
+бланк (фирменный) papier (m) à en-tête<br>
+бэдж badge (m)<br>
+бюллетень bulletin (m)<br>
+визитная карточка carte (f) de visite<br>
+водительские права permis (m) de conduire<br>
+таможенная декларация déclaration (f) de douane<br>
+договор contrat (m)<br>
+документ document (m)<br>
+завещание (документ) testament (m)<br>
+закон loi (f)<br>
+записка mot (m)<br>
+заполнить (~ анкету) remplir (vt)<br>
+запрос demande (f) de renseignements<br>
+зачеркнуть rayer (vt)<br>
+заявка formulaire (m) d'inscription<br>
+квитанция reçu (m)<br>
+конституция constitution (f)<br>
+копия copie (f)<br>
+накладная bordereau (m) de transport<br>
+отчёт rapport (m)<br>
+паспорт passeport (m)<br>
+печать (на документе) cachet (m)<br>
+письмо lettre (f)<br>
+подлинный (документ) authentique (adj)<br>
+подписать signer (vt)<br>
+подпись signature (f)<br>
+предъявлять présenter (vt)<br>
+пригласительный билет lettre (f) d'invitation<br>
+приложение (к договору) annexe (f)<br>
+пропуск (документ) laissez-passer (m)<br>
+разрешение (документ) permis (m)<br>
+рапорт rapport (m)<br>
+расписка reconnaissance (f) de dette<br>
+резюме CV (m)<br>
+рукопись manuscrit (m)<br>
+сертификат certificat (m)<br>
+соглашение accord (m)<br>
+список liste (f)<br>
+счёт (в бизнесе) facture (f)<br>
+счёт (в ресторане) addition (f)<br>
+текст texte (m)<br>
+удостоверение carte (f) d'identité<br>
+чек (банковский) chèque (m) de banque<br>
+чек (кассовый) ticket (m) de caisse<br>
+экземпляр (документа) exemplaire (m)<br>
+<br>
+<span id="s117">117. Отрасли и виды бизнеса</span><br>
+авиакомпания compagnie (f) aérienne<br>
+антиквариат antiquités (f pl)<br>
+аптека pharmacie (f)<br>
+ателье atelier (m) de couture<br>
+аудиторские услуги services (m pl) d'audition<br>
+банковский бизнес banques (f pl)<br>
+бар bar (m)<br>
+бассейн piscine (f)<br>
+бизнес-центр centre (m) d'affaires<br>
+бизнес-школа école (f) de commerce<br>
+биржа bourse (f)<br>
+бухгалтерские услуги services (m pl) comptables<br>
+ветеринар vétérinaire (m)<br>
+вывоз мусора récupération (f) des déchets<br>
+газета journal (m)<br>
+арт-галерея galerie (f) d'art<br>
+гостиница hôtel (m)<br>
+дизайн design (m)<br>
+журнал revue (f)<br>
+издательство maison (f) d'édition<br>
+инвестиции investissements (m pl)<br>
+интернет Internet (m)<br>
+информационное агентство agence (f) d'information<br>
+кадровое агентство agence (f) de recrutement<br>
+казино casino (m)<br>
+кинотеатр cinéma (m)<br>
+книжный магазин librairie (f)<br>
+кондиционеры climatisation (m)<br>
+консалтинг conseil (m)<br>
+курьерская служба coursiers (m pl)<br>
+лёгкая промышленность industrie (f) légère<br>
+магазин magasin (m)<br>
+мебель meubles (m pl)<br>
+медицина médecine (f)<br>
+мороженое glace (f)<br>
+музей musée (m)<br>
+недвижимость immobilier (m)<br>
+нефть pétrole (m)<br>
+ночной клуб boîte (f) de nuit<br>
+одежда vêtement (m)<br>
+охранное агентство agence (f) de sécurité<br>
+перевозки sociétés de transport<br>
+пивоварня brasserie (f)<br>
+полиграфия imprimerie (f)<br>
+похоронное бюро maison (f) funéraire<br>
+прачечная blanchisserie (f)<br>
+продукты питания produits (m pl) alimentaires<br>
+промышленность industrie (f)<br>
+радио radio (f)<br>
+реклама publicité (f), pub (f)<br>
+рекламное агентство agence (f) publicitaire<br>
+ресторан restaurant (m)<br>
+салон красоты salon (m) de beauté<br>
+склад entrepôt (m)<br>
+спиртные напитки boissons (f pl) alcoolisées<br>
+спорт sport (m)<br>
+стоматология dentistes (pl)<br>
+страхование assurance (f)<br>
+строительство bâtiment (m)<br>
+супермаркет supermarché (m)<br>
+театр théâtre (m)<br>
+телевидение télévision (f)<br>
+торговля commerce (m)<br>
+торговля по каталогу vente (f) par catalogue<br>
+туризм tourisme (m)<br>
+фармацевтика industrie (f) pharmaceutique<br>
+финансовые услуги service (m) financier<br>
+химчистка pressing (m)<br>
+ювелир bijoutier (m)<br>
+ювелирные изделия bijouterie (f)<br>
+юридические услуги service (m) juridique<br>
+<br>
+<span id="s118">118. Выставка</span><br>
+выставка salon (m)<br>
+торговая выставка salon (m) commercial<br>
+участие participation (f)<br>
+участвовать participer à …<br>
+участник participant (m)<br>
+дирекция, оргкомитет direction (f)<br>
+директор directeur (m)<br>
+организатор organisateur (m)<br>
+организовывать organiser (vt)<br>
+заявка на участие demande (m) de participation<br>
+заполнить (документ) remplir (vt)<br>
+детали (подробности) détails (m pl)<br>
+информация information (f)<br>
+цена prix (m)<br>
+включая y compris<br>
+включать (о цене) inclure (vt)<br>
+платить payer (vi, vt)<br>
+регистрационный взнос droits (m pl) d'inscription<br>
+вход entrée (f)<br>
+павильон pavillon (m)<br>
+регистрировать enregistrer (vt)<br>
+бэдж badge (m)<br>
+выставочный стенд stand (m)<br>
+резервировать (~ стенд) réserver (vt)<br>
+витрина vitrine (f)<br>
+светильник lampe (f)<br>
+дизайн design (m)<br>
+располагать (размещать) mettre, placer<br>
+располагаться être placé<br>
+дистрибьютор distributeur (m)<br>
+поставщик fournisseur (m)<br>
+поставлять fournir (vt)<br>
+страна pays (m)<br>
+иностранный étranger (adj)<br>
+продукт produit (m)<br>
+ассоциация association (f)<br>
+конференц-зал salle (f) de conférences<br>
+конгресс congrès (m)<br>
+конкурс concours (m)<br>
+посетитель visiteur (m)<br>
+посещать visiter (vt)<br>
+заказчик client (m)<br>
+<br>
+<span id="s119">119. Средства массовой информации</span><br>
+газета journal (m)<br>
+журнал revue (f)<br>
+пресса presse (f)<br>
+радио radio (f)<br>
+радиостанция station (f) de radio<br>
+телевидение télévision (f)<br>
+ведущий (ТВ) animateur (m)<br>
+диктор présentateur (m)<br>
+комментатор commentateur (m)<br>
+журналист journaliste (m)<br>
+корреспондент correspondant (m)<br>
+фотокорреспондент reporter photographe (m)<br>
+репортёр reporter (m)<br>
+редактор rédacteur (m)<br>
+главный редактор rédacteur (m) en chef<br>
+подписаться (на газету) s'abonner (vp)<br>
+подписка abonnement (m)<br>
+подписчик abonné (m)<br>
+читать lire (vi, vt)<br>
+читатель lecteur (m)<br>
+тираж (газеты, журнала) tirage (m)<br>
+ежемесячный mensuel (adj)<br>
+еженедельный hebdomadaire (adj)<br>
+номер (журнала) numéro (m)<br>
+свежий (напр. журнал) nouveau (adj)<br>
+заголовок titre (m)<br>
+заметка (в газете) entrefilet (m)<br>
+рубрика rubrique (f)<br>
+статья article (m)<br>
+страница page (f)<br>
+репортаж reportage (m)<br>
+событие événement (m)<br>
+сенсация sensation (f)<br>
+скандал scandale (m)<br>
+скандальный scandaleux<br>
+громкий (скандал) grand (adj)<br>
+передача (ТВ) émission (f)<br>
+интервью interview (f)<br>
+прямая трансляция émission (f) en direct<br>
+канал (вещания) chaîne (f)<br>
+<br>
+<span id="s120">120. Сельское хозяйство</span><br>
+сельское хозяйство agriculture (f)<br>
+крестьянин paysan (m)<br>
+крестьянка paysanne (f)<br>
+фермер fermier (m)<br>
+трактор tracteur (m)<br>
+комбайн moissonneuse-batteuse (f)<br>
+плуг charrue (f)<br>
+пахать labourer (vt)<br>
+пашня champ (m) labouré<br>
+борозда sillon (m)<br>
+сеять semer (vt)<br>
+сеялка semeuse (f)<br>
+посев (действие) semailles (f pl)<br>
+коса (орудие) faux (f)<br>
+косить (траву) faucher (vt)<br>
+лопата pelle (f)<br>
+копать (вскапывать) bêcher (vt)<br>
+тяпка couperet (m)<br>
+полоть sarcler (vt)<br>
+сорняк mauvaise herbe (f)<br>
+лейка arrosoir (m)<br>
+поливать arroser (vt)<br>
+полив arrosage (m)<br>
+вилы fourche (f)<br>
+грабли râteau (m)<br>
+удобрение (вещество) engrais (m)<br>
+удобрять engraisser (vt)<br>
+навоз fumier (m)<br>
+поле champ (m)<br>
+луг pré (m)<br>
+огород potager (m)<br>
+сад jardin (m)<br>
+пасти (скот) faire paître<br>
+пастух berger (m)<br>
+пастбище pâturage (m)<br>
+животноводство élevage (m)<br>
+овцеводство élevage (m) de moutons<br>
+плантация plantation (f)<br>
+грядка plate-bande (f)<br>
+парник serre (f)<br>
+засуха sécheresse (f)<br>
+засушливый (лето, период) sec (adj)<br>
+зерно, зерновые grains (m pl)<br>
+зерновые (сущ.) céréales (f pl)<br>
+убирать (урожай) récolter (vt)<br>
+мельник meunier (m)<br>
+мельница moulin (m)<br>
+молоть (зерно) moudre (vt)<br>
+мука farine (f)<br>
+солома paille (f)<br>
+<br>
+<span id="s121">121. Стройка. Строительные работы</span><br>
+стройка (место) chantier (m)<br>
+строить construire (vt)<br>
+строитель ouvrier (m) du bâtiment<br>
+проект projet (m)<br>
+архитектор architecte (m)<br>
+рабочий ouvrier (m)<br>
+фундамент fondations (f pl)<br>
+крыша toit (m)<br>
+свая pieu (f) de fondation<br>
+стена mur (m)<br>
+арматура ferraillage (m)<br>
+строительные леса échafaudages (m pl)<br>
+бетон béton (m)<br>
+гранит granit (m)<br>
+камень pierre (f)<br>
+кирпич brique (f)<br>
+песок sable (m)<br>
+цемент ciment (m)<br>
+штукатурка plâtre (m)<br>
+штукатурить plâtrer (vt)<br>
+краска peinture (f)<br>
+красить peindre (vt)<br>
+бочка tonneau (m)<br>
+строительный кран grue (f)<br>
+поднимать monter (vt)<br>
+опускать abaisser (vt)<br>
+бульдозер bulldozer (m)<br>
+экскаватор excavateur (m)<br>
+ковш godet (m)<br>
+копать (~ котлован) creuser (vt)<br>
+каска casque (m)<br>
+<br>
+<span id="s122">122. Наука. Исследования. Учёные</span><br>
+наука science (f)<br>
+научный scientifique (adj)<br>
+учёный savant (m)<br>
+теория théorie (f)<br>
+аксиома axiome (m)<br>
+анализ analyse (f)<br>
+анализировать analyser (vt)<br>
+аргумент argument (m)<br>
+вещество substance (f)<br>
+гипотеза hypothèse (f)<br>
+дилемма dilemme (m)<br>
+диссертация thèse (f)<br>
+догма dogme (m)<br>
+доктрина doctrine (f)<br>
+исследование (поиск) recherche (f)<br>
+исследовать rechercher (vt)<br>
+контроль (испытания) test (m)<br>
+лаборатория laboratoire (m)<br>
+метод méthode (f)<br>
+молекула molécule (f)<br>
+мониторинг monitoring (m)<br>
+открытие (в науке) découverte (f)<br>
+постулат postulat (m)<br>
+принцип principe (m)<br>
+прогноз prévision (f)<br>
+прогнозировать prévoir (vt)<br>
+синтез synthèse (f)<br>
+тенденция tendance (f)<br>
+теорема théorème (m)<br>
+учения enseignements (m pl)<br>
+факт fait (m)<br>
+экспедиция expédition (f)<br>
+эксперимент expérience (f)<br>
+академик académicien (m)<br>
+бакалавр bachelier (m)<br>
+доктор docteur (m)<br>
+доцент chargé (m) de cours<br>
+магистр magistère (m)<br>
+профессор professeur (m)<br>
+<br>
+<span id="s123">123. Поиск работы. Увольнение</span><br>
+работа travail (m)<br>
+кадры, штат employés (pl)<br>
+персонал personnel (m)<br>
+карьера carrière (f)<br>
+перспективы perspective (f)<br>
+мастерство maîtrise (f)<br>
+подбор sélection (f)<br>
+кадровое агентство agence (f) de recrutement<br>
+резюме CV (m)<br>
+собеседование entretien (m)<br>
+вакансия emploi (m) vacant<br>
+зарплата salaire (m)<br>
+оклад salaire (m) fixe<br>
+оплата rémunération (f)<br>
+должность poste (m)<br>
+обязанность fonction (f)<br>
+круг обязанностей liste (f) des fonctions<br>
+занятой (о человеке) occupé (adj)<br>
+уволить licencier (vt)<br>
+увольнение licenciement (m)<br>
+безработица chômage (m)<br>
+безработный (сущ.) chômeur (m)<br>
+пенсия retraite (f)<br>
+уйти на пенсию prendre sa retraite<br>
+<br>
+<span id="s124">124. Люди в среде бизнеса</span><br>
+директор directeur (m)<br>
+управляющий gérant (m)<br>
+руководитель, шеф patron (m)<br>
+начальник supérieur (m)<br>
+начальство supérieurs (m pl)<br>
+президент président (m)<br>
+председатель président (m)<br>
+заместитель adjoint (m)<br>
+помощник assistant (m)<br>
+секретарь secrétaire (m, f)<br>
+личный секретарь secrétaire (m, f) personnel<br>
+бизнесмен homme (m) d'affaires<br>
+предприниматель entrepreneur (m)<br>
+основатель fondateur (m)<br>
+основать fonder (vt)<br>
+учредитель fondateur (m)<br>
+партнёр partenaire (m)<br>
+акционер actionnaire (m)<br>
+миллионер millionnaire (m)<br>
+миллиардер milliardaire (m)<br>
+владелец propriétaire (m)<br>
+землевладелец propriétaire (m) foncier<br>
+клиент client (m)<br>
+постоянный клиент client (m) régulier<br>
+покупатель acheteur (m)<br>
+посетитель visiteur (m)<br>
+профессионал professionnel (m)<br>
+эксперт expert (m)<br>
+специалист spécialiste (m)<br>
+банкир banquier (m)<br>
+брокер courtier (m)<br>
+кассир caissier (m)<br>
+бухгалтер comptable (m)<br>
+охранник agent (m) de sécurité<br>
+инвестор investisseur (m)<br>
+должник débiteur (m)<br>
+кредитор créancier (m)<br>
+заёмщик emprunteur (m)<br>
+импортёр importateur (m)<br>
+экспортёр exportateur (m)<br>
+производитель producteur (m)<br>
+дистрибьютор distributeur (m)<br>
+посредник intermédiaire (m)<br>
+консультант conseiller (m)<br>
+представитель représentant (m)<br>
+агент agent (m)<br>
+страховой агент agent (m) d'assurances<br>
+<br>
+<span id="s125">125. Профессии в сфере услуг</span><br>
+повар cuisinier (m)<br>
+шеф-повар cuisinier (m) en chef<br>
+пекарь boulanger (m)<br>
+бармен barman (m)<br>
+официант serveur (m)<br>
+официантка serveuse (f)<br>
+адвокат avocat (m)<br>
+юрист juriste (m)<br>
+нотариус notaire (m)<br>
+электрик électricien (m)<br>
+сантехник plombier (m)<br>
+плотник charpentier (m)<br>
+массажист masseur (m)<br>
+массажистка masseuse (f)<br>
+врач médecin (m)<br>
+таксист chauffeur (m) de taxi<br>
+шофёр chauffeur (m)<br>
+курьер livreur (m)<br>
+горничная femme (f) de chambre<br>
+охранник agent (m) de sécurité<br>
+стюардесса hôtesse (f) de l'air<br>
+учитель professeur (m)<br>
+библиотекарь bibliothécaire (m)<br>
+переводчик traducteur (m)<br>
+переводчик (устный) interprète (m)<br>
+гид (экскурсовод) guide (m)<br>
+парикмахер coiffeur (m)<br>
+почтальон facteur (m)<br>
+продавец vendeur (m)<br>
+садовник jardinier (m)<br>
+слуга serviteur (m)<br>
+служанка servante (f)<br>
+уборщица femme (f) de ménage<br>
+<br>
+<span id="s126">126. Военные профессии. Звания</span><br>
+рядовой soldat (m)<br>
+сержант sergent (m)<br>
+лейтенант lieutenant (m)<br>
+капитан capitaine (m)<br>
+майор commandant (m)<br>
+полковник colonel (m)<br>
+генерал général (m)<br>
+маршал maréchal (m)<br>
+адмирал amiral (m)<br>
+военный militaire (m)<br>
+солдат soldat (m)<br>
+офицер officier (m)<br>
+командир commandant (m)<br>
+пограничник garde-frontière (m)<br>
+радист opérateur (m) radio<br>
+разведчик éclaireur (m)<br>
+сапёр démineur (m)<br>
+стрелок tireur (m)<br>
+штурман navigateur (m)<br>
+<br>
+<span id="s127">127. Государственные и религиозные служащие</span><br>
+король roi (m)<br>
+королева reine (f)<br>
+принц prince (m)<br>
+принцесса princesse (f)<br>
+царь tsar (m)<br>
+царица tsarine (f)<br>
+президент président (m)<br>
+министр ministre (m)<br>
+премьер-министр premier ministre (m)<br>
+сенатор sénateur (m)<br>
+дипломат diplomate (m)<br>
+консул consul (m)<br>
+посол ambassadeur (m)<br>
+советник conseiller (m)<br>
+чиновник fonctionnaire (m)<br>
+префект préfet (m)<br>
+мэр maire (m)<br>
+судья juge (m)<br>
+прокурор procureur (m)<br>
+миссионер missionnaire (m)<br>
+монах moine (m)<br>
+аббат abbé (m)<br>
+раввин rabbin (m)<br>
+визирь vizir (m)<br>
+шах shah (m)<br>
+шейх cheik (m)<br>
+<br>
+<span id="s128">128. Профессии в сельском хозяйстве</span><br>
+пчеловод apiculteur (m)<br>
+пастух berger (m)<br>
+агроном agronome (m)<br>
+животновод éleveur (m)<br>
+ветеринар vétérinaire (m)<br>
+фермер fermier (m)<br>
+винодел vinificateur (m)<br>
+зоолог zoologiste (m)<br>
+ковбой cow-boy (m)<br>
+<br>
+<span id="s129">129. Профессии в области искусства</span><br>
+актёр acteur (m)<br>
+актриса actrice (f)<br>
+певец chanteur (m)<br>
+певица cantatrice (f)<br>
+танцор danseur (m)<br>
+танцовщица danseuse (f)<br>
+артист artiste (m)<br>
+артистка artiste (f)<br>
+музыкант musicien (m)<br>
+пианист pianiste (m)<br>
+гитарист guitariste (m)<br>
+дирижёр chef (m) d'orchestre<br>
+композитор compositeur (m)<br>
+импресарио imprésario (m)<br>
+режиссёр metteur (m) en scène<br>
+продюсер producteur (m)<br>
+сценарист scénariste (m)<br>
+критик critique (m)<br>
+писатель écrivain (m)<br>
+поэт poète (m)<br>
+скульптор sculpteur (m)<br>
+художник peintre (m)<br>
+жонглёр jongleur (m)<br>
+клоун clown (m)<br>
+акробат acrobate (m)<br>
+фокусник magicien (m)<br>
+<br>
+<span id="s130">130. Профессии различные</span><br>
+врач médecin (m)<br>
+медсестра infirmière (f)<br>
+психиатр psychiatre (m)<br>
+стоматолог stomatologue (m)<br>
+хирург chirurgien (m)<br>
+астронавт astronaute (m)<br>
+астроном astronome (m)<br>
+лётчик, пилот pilote (m)<br>
+водитель chauffeur (m)<br>
+машинист conducteur (m) de train<br>
+механик mécanicien (m)<br>
+шахтёр mineur (m)<br>
+рабочий ouvrier (m)<br>
+слесарь serrurier (m)<br>
+столяр menuisier (m)<br>
+токарь tourneur (m)<br>
+строитель ouvrier (m) du bâtiment<br>
+сварщик soudeur (m)<br>
+профессор professeur (m)<br>
+архитектор architecte (m)<br>
+историк historien (m)<br>
+учёный savant (m)<br>
+физик physicien (m)<br>
+химик chimiste (m)<br>
+археолог archéologue (m)<br>
+геолог géologue (m)<br>
+исследователь chercheur (m)<br>
+няня baby-sitter (m, f)<br>
+учитель, педагог pédagogue (m, f)<br>
+редактор rédacteur (m)<br>
+главный редактор rédacteur (m) en chef<br>
+корреспондент correspondant (m)<br>
+машинистка dactylographe (f)<br>
+дизайнер designer (m)<br>
+компьютерщик informaticien (m)<br>
+программист programmeur (m)<br>
+инженер ingénieur (m)<br>
+моряк marin (m)<br>
+матрос matelot (m)<br>
+спасатель secouriste (m)<br>
+пожарный pompier (m)<br>
+полицейский policier (m)<br>
+сторож veilleur (m) de nuit<br>
+сыщик détective (m)<br>
+таможенник douanier (m)<br>
+телохранитель garde (m) du corps<br>
+охранник (в тюрьме) gardien (m) de prison<br>
+инспектор inspecteur (m)<br>
+спортсмен sportif (m)<br>
+тренер entraîneur (m)<br>
+мясник boucher (m)<br>
+сапожник cordonnier (m)<br>
+коммерсант commerçant (m)<br>
+грузчик chargeur (m)<br>
+модельер couturier (m)<br>
+модель (манекенщица) modèle (f)<br>
+<br>
+<span id="s131">131. Занятия. Социальное положение</span><br>
+школьник écolier (m)<br>
+студент étudiant (m)<br>
+философ philosophe (m)<br>
+экономист économiste (m)<br>
+изобретатель inventeur (m)<br>
+безработный (сущ.) chômeur (m)<br>
+пенсионер retraité (m)<br>
+шпион espion (m)<br>
+заключённый prisonnier (m)<br>
+забастовщик gréviste (m)<br>
+бюрократ bureaucrate (m)<br>
+путешественник voyageur (m)<br>
+гомосексуалист homosexuel (m)<br>
+хакер hacker (m)<br>
+хиппи hippie (m, f)<br>
+бандит bandit (m)<br>
+наёмный убийца tueur (m) à gages<br>
+наркоман drogué (m)<br>
+торговец наркотиками trafiquant (m) de drogue<br>
+проститутка prostituée (f)<br>
+сутенёр souteneur (m)<br>
+колдун sorcier (m)<br>
+колдунья sorcière (f)<br>
+пират pirate (m)<br>
+раб esclave (m)<br>
+самурай samouraï (m)<br>
+дикарь sauvage (m)<br>
+<br>
+<span id="s132">132. Виды спорта. Спортсмены</span><br>
+спортсмен sportif (m)<br>
+вид спорта type (m) de sport<br>
+баскетбол basket-ball (m)<br>
+баскетболист basketteur (m)<br>
+бейсбол base-ball (m)<br>
+бейсболист joueur (m) de base-ball<br>
+футбол football (m)<br>
+футболист joueur (m) de football<br>
+вратарь gardien (m) de but<br>
+хоккей hockey (m)<br>
+хоккеист hockeyeur (m)<br>
+волейбол volley-ball (m)<br>
+волейболист joueur (m) de volley-ball<br>
+бокс boxe (f)<br>
+боксёр boxeur (m)<br>
+борьба lutte (f)<br>
+борец lutteur (m)<br>
+карате karaté (m)<br>
+каратист karatéka (m)<br>
+дзюдо judo (m)<br>
+дзюдоист judoka (m)<br>
+теннис tennis (m)<br>
+теннисист joueur (m) de tennis<br>
+плавание natation (f)<br>
+пловец nageur (m)<br>
+фехтование escrime (f)<br>
+фехтовальщик escrimeur (m)<br>
+шахматы échecs (m pl)<br>
+шахматист joueur (m) d'échecs<br>
+альпинизм alpinisme (m)<br>
+альпинист alpiniste (m)<br>
+бег course (f)<br>
+бегун coureur (m)<br>
+лёгкая атлетика athlétisme (m)<br>
+атлет athlète (m)<br>
+конный спорт équitation (f)<br>
+наездник cavalier (m)<br>
+фигурное катание patinage (m) artistique<br>
+фигурист patineur (m)<br>
+фигуристка patineuse (f)<br>
+тяжёлая атлетика haltérophilie (f)<br>
+тяжелоатлет, штангист haltérophile (m)<br>
+автогонки course (f) automobile<br>
+гонщик pilote (m)<br>
+велоспорт cyclisme (m)<br>
+велосипедист cycliste (m)<br>
+прыжки в длину sauts (pl) en longueur<br>
+прыжки с шестом sauts (pl) à la perche<br>
+прыгун sauteur (m)<br>
+<br>
+<span id="s133">133. Виды спорта. Разное</span><br>
+американский футбол football (m) américain<br>
+бадминтон badminton (m)<br>
+биатлон biathlon (m)<br>
+бильярд billard (m)<br>
+бобслей bobsleigh (m)<br>
+бодибилдинг bodybuilding (m)<br>
+водное поло water-polo (m)<br>
+гандбол handball (m)<br>
+гольф golf (m)<br>
+гребля aviron (m)<br>
+дайвинг plongée (f)<br>
+лыжные гонки course (f) à skis<br>
+настольный теннис tennis (m) de table<br>
+парусный спорт voile (m)<br>
+ралли rallye (m)<br>
+регби rugby (m)<br>
+сноуборд snowboard (m)<br>
+стрельба из лука tir (m) à l'arc<br>
+<br>
+<span id="s134">134. Спортивный зал</span><br>
+штанга barre (f) à disques<br>
+гантели haltères (m pl)<br>
+тренажёр appareil (m) d'entraînement<br>
+велотренажёр vélo (m) d'exercice<br>
+беговая дорожка tapis (m) roulant<br>
+перекладина barre (f) fixe<br>
+брусья barres (pl) parallèles<br>
+конь cheval (m) d'Arçons<br>
+мат tapis (m) gymnastique<br>
+скакалка corde (f) à sauter<br>
+аэробика aérobic (m)<br>
+йога yoga (m)<br>
+<br>
+<span id="s135">135. Хоккей</span><br>
+хоккей hockey (m)<br>
+хоккеист hockeyeur (m)<br>
+играть в хоккей jouer au hockey<br>
+лёд glace (f)<br>
+шайба palet (m)<br>
+клюшка crosse (f)<br>
+коньки patins (m pl)<br>
+борт rebord (m)<br>
+бросок (хокк.) tir (m)<br>
+вратарь gardien (m) de but<br>
+гол but (m)<br>
+забить гол marquer un but<br>
+период (хокк.) période (f)<br>
+2-й период deuxième période (f)<br>
+скамейка запасных banc (m) des remplaçants<br>
+<br>
+<span id="s136">136. Футбол</span><br>
+футбол football (m)<br>
+футболист joueur (m) de football<br>
+играть в футбол jouer au football<br>
+высшая лига ligue (f) supérieure<br>
+футбольный клуб club (m) de football<br>
+тренер entraîneur (m)<br>
+владелец propriétaire (m)<br>
+команда équipe (f)<br>
+капитан команды capitaine (m) de l'équipe<br>
+игрок joueur (m)<br>
+запасной игрок remplaçant (m)<br>
+нападающий attaquant (m)<br>
+центральный нападающий avant-centre (m)<br>
+бомбардир butteur (m)<br>
+защитник arrière (m)<br>
+полузащитник demi (m)<br>
+матч match (m)<br>
+встречаться se rencontrer (vp)<br>
+финал finale (f)<br>
+полуфинал demi-finale (f)<br>
+чемпионат championnat (m)<br>
+тайм mi-temps (f)<br>
+1-й тайм première mi-temps (f)<br>
+перерыв mi-temps (f)<br>
+ворота but (m)<br>
+вратарь gardien (m) de but<br>
+штанга poteau (m)<br>
+перекладина (ворот) barre (f)<br>
+сетка (ворот) filet (m)<br>
+пропустить гол encaisser un but<br>
+мяч ballon (m)<br>
+пас, передача passe (f)<br>
+удар coup (m)<br>
+нанести удар porter un coup<br>
+штрафной удар coup (m) franc<br>
+угловой удар corner (m)<br>
+атака attaque (f)<br>
+контратака contre-attaque (f)<br>
+комбинация combinaison (f)<br>
+арбитр arbitre (m)<br>
+свистеть siffler (vi)<br>
+свисток sifflet (m)<br>
+нарушение foul (m)<br>
+нарушить commettre un foul<br>
+удалить с поля expulser du terrain<br>
+жёлтая карточка carton (m) jaune<br>
+красная карточка carton (m) rouge<br>
+дисквалификация disqualification (f)<br>
+дисквалифицировать disqualifier (vt)<br>
+пенальти penalty (m)<br>
+стенка (футб.) mur (m)<br>
+забить marquer (vt)<br>
+гол but (m)<br>
+забить гол marquer un but<br>
+замена remplacement (m)<br>
+заменить (игрока) remplacer (vt)<br>
+правила règles (f pl)<br>
+тактика tactique (f)<br>
+стадион stade (m)<br>
+трибуна (стадиона) tribune (f)<br>
+фан, болельщик supporteur (m)<br>
+кричать crier (vi)<br>
+табло tableau (m)<br>
+счёт (спорт.) score (m)<br>
+поражение défaite (f)<br>
+проиграть perdre (vi)<br>
+ничья match (m) nul<br>
+сыграть вничью faire match nul<br>
+победа victoire (f)<br>
+победить gagner (vi, vt)<br>
+чемпион champion (m)<br>
+лучший meilleur (adj)<br>
+поздравлять féliciter (vt)<br>
+комментатор commentateur (m)<br>
+комментировать commenter (vt)<br>
+трансляция retransmission (f)<br>
+<br>
+<span id="s137">137. Горные лыжи</span><br>
+лыжи skis (m pl)<br>
+кататься на лыжах faire du ski<br>
+горнолыжный курорт station (f) de ski<br>
+подъёмник remontée (f) mécanique<br>
+палки (лыжные) bâtons (m pl)<br>
+склон pente (f)<br>
+слалом slalom (m)<br>
+<br>
+<span id="s138">138. Теннис. Гольф</span><br>
+гольф golf (m)<br>
+гольф-клуб club (m) de golf<br>
+игрок в гольф joueur (m) au golf<br>
+лунка trou (m)<br>
+клюшка club (m)<br>
+тележка для клюшек chariot (m) de golf<br>
+теннис tennis (m)<br>
+корт court (m) de tennis<br>
+подача service (m)<br>
+подавать servir (vi)<br>
+ракетка raquette (f)<br>
+сетка filet (m)<br>
+мяч balle (f)<br>
+<br>
+<span id="s139">139. Шахматы</span><br>
+шахматы (игра) échecs (m pl)<br>
+шахматы (фигуры) pièces (f pl)<br>
+шахматист joueur (m) d'échecs<br>
+шахматная доска échiquier (m)<br>
+фигура (шахм.) pièce (f)<br>
+белые blancs (m pl)<br>
+чёрные noirs (m pl)<br>
+пешка pion (m)<br>
+слон fou (m)<br>
+конь cavalier (m)<br>
+ладья tour (f)<br>
+ферзь reine (f)<br>
+король roi (m)<br>
+ход coup (m)<br>
+ходить jouer (vt)<br>
+пожертвовать (фигуру) sacrifier (vt)<br>
+рокировка (шахм.) roque (m)<br>
+шах échec (m)<br>
+мат mat (m)<br>
+шахматный турнир tournoi (m) d'échecs<br>
+гроссмейстер grand maître (m)<br>
+комбинация combinaison (f)<br>
+партия partie (f)<br>
+шашки dames (f pl)<br>
+<br>
+<span id="s140">140. Бокс</span><br>
+бокс boxe (f)<br>
+бой (в боксе) combat (m)<br>
+поединок match (m)<br>
+раунд round (m)<br>
+ринг ring (m)<br>
+гонг gong (m)<br>
+удар coup (m)<br>
+нокдаун knock-down (m)<br>
+нокаут knock-out (m)<br>
+нокаутировать mettre KO<br>
+боксёрская перчатка gant (m) de boxe<br>
+рефери arbitre (m)<br>
+легкий вес poids (m) léger<br>
+средний вес poids (m) moyen<br>
+тяжелый вес poids (m) lourd<br>
+<br>
+<span id="s141">141. Спорт. Разное</span><br>
+Олимпийские игры Jeux (m pl) olympiques<br>
+победитель gagnant (m)<br>
+побеждать remporter (vt)<br>
+выиграть gagner (vi)<br>
+лидер leader (m)<br>
+лидировать prendre la tête<br>
+первое место première place (f)<br>
+второе место deuxième place (f)<br>
+третье место troisième place (f)<br>
+медаль médaille (f)<br>
+трофей trophée (m)<br>
+кубок coupe (f)<br>
+приз prix (m)<br>
+главный приз prix (m) principal<br>
+рекорд record (m)<br>
+ставить рекорд établir un record<br>
+финал (спорт.) finale (f)<br>
+финальный final (adj)<br>
+чемпион champion (m)<br>
+чемпионат championnat (m)<br>
+стадион stade (m)<br>
+трибуна (стадиона) tribune (f)<br>
+фан, болельщик supporteur (m)<br>
+противник adversaire (m)<br>
+старт départ (m)<br>
+финиш ligne (f) d'arrivée<br>
+поражение (проигрыш) défaite (f)<br>
+проиграть perdre (vi)<br>
+судья arbitre (m)<br>
+жюри jury (m)<br>
+счёт score (m)<br>
+ничья match (m) nul<br>
+сыграть вничью faire match nul<br>
+очко point (m)<br>
+результат résultat (m)<br>
+тайм, период période (f)<br>
+перерыв mi-temps (f)<br>
+допинг dopage (m)<br>
+штрафовать (спорт) pénaliser (vt)<br>
+дисквалифицировать disqualifier (vt)<br>
+снаряд (спорт.) agrès (m)<br>
+копьё (спорт.) lance (f)<br>
+ядро poids (m)<br>
+шар (в бильярде и т.п.) bille (f)<br>
+цель (при стрельбе) cible (m)<br>
+мишень cible (f)<br>
+стрелять tirer (vi)<br>
+точный (попадание) précis (adj)<br>
+тренер entraîneur (m)<br>
+тренировать entraîner (vt)<br>
+тренироваться s'entraîner (vp)<br>
+тренировка entraînement (m)<br>
+спортзал salle (f) de gym<br>
+упражнение exercice (m)<br>
+разминка échauffement (m)<br>
+<br>
+<span id="s142">142. Школа</span><br>
+школа école (f)<br>
+директор школы directeur (m) d'école<br>
+ученик élève (m)<br>
+ученица élève (f)<br>
+школьник écolier (m)<br>
+школьница écolière (f)<br>
+учить (об учителе) enseigner (vt)<br>
+учить (что-л.) apprendre (vt)<br>
+учить наизусть apprendre par cœur<br>
+учиться (чему-л.) apprendre (vi)<br>
+учиться (ходить в школу) être étudiant, -e<br>
+идти в школу aller à l'école<br>
+алфавит alphabet (m)<br>
+предмет (дисциплина) matière (f)<br>
+класс salle (f) de classe<br>
+урок leçon (f)<br>
+перемена récréation (f)<br>
+звонок sonnerie (f)<br>
+парта pupitre (m)<br>
+доска (школьная) tableau (m)<br>
+отметка note (f)<br>
+хорошая отметка bonne note (f)<br>
+плохая отметка mauvaise note (f)<br>
+ставить отметку donner une note<br>
+ошибка faute (f)<br>
+делать ошибки faire des fautes<br>
+исправлять (ошибку) corriger (vt)<br>
+шпаргалка antisèche (f)<br>
+домашнее задание devoir (m)<br>
+упражнение exercice (m)<br>
+присутствовать être présent<br>
+отсутствовать être absent<br>
+пропускать уроки manquer l'école<br>
+наказывать punir (vt)<br>
+наказание punition (f)<br>
+поведение conduite (f)<br>
+дневник carnet (m) de notes<br>
+карандаш crayon (m)<br>
+ластик gomme (f)<br>
+мел craie (f)<br>
+пенал plumier (m)<br>
+портфель cartable (m)<br>
+ручка stylo (m)<br>
+тетрадь cahier (m)<br>
+учебник manuel (m)<br>
+циркуль compas (m)<br>
+чертить dessiner (vt)<br>
+чертёж dessin (m) technique<br>
+стихотворение poésie (f)<br>
+наизусть par cœur (adv)<br>
+учить наизусть apprendre par cœur<br>
+каникулы vacances (f pl)<br>
+быть на каникулах être en vacances<br>
+провести каникулы passer les vacances<br>
+контрольная работа interrogation (f) écrite<br>
+сочинение composition (f)<br>
+диктант dictée (f)<br>
+экзамен examen (m)<br>
+сдавать экзамены passer les examens<br>
+опыт (химический ~) expérience (f)<br>
+<br>
+<span id="s143">143. Высшее учебное заведение</span><br>
+академия académie (f)<br>
+университет université (f)<br>
+факультет faculté (f)<br>
+студент étudiant (m)<br>
+студентка étudiante (f)<br>
+преподаватель enseignant (m)<br>
+аудитория (помещение) salle (f)<br>
+выпускник (вуза) licencié (m)<br>
+диплом diplôme (m)<br>
+диссертация thèse (f)<br>
+исследование (научн. труд) étude (f)<br>
+лаборатория laboratoire (m)<br>
+лекция cours (m)<br>
+однокурсник camarade (m) de cours<br>
+стипендия bourse (f)<br>
+учёная степень grade (m) universitaire<br>
+<br>
+<span id="s144">144. Названия наук и дисциплин</span><br>
+математика mathématiques (f pl)<br>
+алгебра algèbre (f)<br>
+геометрия géométrie (f)<br>
+астрономия astronomie (f)<br>
+биология biologie (f)<br>
+география géographie (f)<br>
+геология géologie (f)<br>
+история histoire (f)<br>
+медицина médecine (f)<br>
+педагогика pédagogie (f)<br>
+право droit (m)<br>
+физика physique (f)<br>
+химия chimie (f)<br>
+философия philosophie (f)<br>
+психология psychologie (f)<br>
+<br>
+<span id="s145">145. Письмо. Части речи. Орфография</span><br>
+грамматика grammaire (f)<br>
+лексика vocabulaire (m)<br>
+фонетика phonétique (f)<br>
+существительное nom (m)<br>
+прилагательное adjectif (m)<br>
+глагол verbe (m)<br>
+наречие adverbe (m)<br>
+местоимение pronom (m)<br>
+междометие interjection (f)<br>
+предлог préposition (f)<br>
+корень слова racine (f)<br>
+окончание terminaison (f)<br>
+приставка préfixe (m)<br>
+слог (часть слова) syllabe (f)<br>
+суффикс suffixe (m)<br>
+ударение accent (m) tonique<br>
+апостроф apostrophe (m)<br>
+точка point (m)<br>
+запятая virgule (f)<br>
+точка с запятой point (m) virgule<br>
+двоеточие deux-points (m)<br>
+многоточие points (m pl) de suspension<br>
+вопросительный знак point (m) d'interrogation<br>
+восклицательный знак point (m) d'exclamation<br>
+кавычки guillemets (m pl)<br>
+в кавычках entre guillemets<br>
+скобки parenthèses (f pl)<br>
+в скобках entre parenthèses<br>
+дефис trait (m) d'union<br>
+тире tiret (m)<br>
+пробел (между словами) blanc (m)<br>
+буква lettre (f)<br>
+большая буква majuscule (f)<br>
+гласный звук voyelle (f)<br>
+согласный звук consonne (f)<br>
+предложение proposition (f)<br>
+подлежащее (лингв.) sujet (m)<br>
+сказуемое prédicat (m)<br>
+строка ligne (f)<br>
+с новой строки à la ligne<br>
+абзац paragraphe (m)<br>
+слово mot (m)<br>
+словосочетание groupe (m) de mots<br>
+выражение expression (f)<br>
+синоним synonyme (m)<br>
+антоним antonyme (m)<br>
+правило règle (f)<br>
+исключение exception (f)<br>
+верный (правильный) correct (adj)<br>
+спряжение conjugaison (f)<br>
+склонение déclinaison (f)<br>
+падеж cas (m)<br>
+вопрос question (f)<br>
+подчеркнуть souligner (vt)<br>
+пунктир pointillé (m)<br>
+<br>
+<span id="s146">146. Изучение иностранных языков</span><br>
+язык (напр. русский) langue (f)<br>
+иностранный язык langue (f) étrangère<br>
+изучать étudier (vt)<br>
+учить (иностр. язык) apprendre (vt)<br>
+читать lire (vi, vt)<br>
+говорить parler (vi)<br>
+понимать comprendre (vt)<br>
+писать écrire (vt)<br>
+быстро vite (adv)<br>
+медленно lentement (adv)<br>
+свободно couramment (adv)<br>
+правила règles (f pl)<br>
+грамматика grammaire (f)<br>
+лексика vocabulaire (m)<br>
+фонетика phonétique (f)<br>
+учебник manuel (m)<br>
+словарь dictionnaire (m)<br>
+самоучитель manuel (m) autodidacte<br>
+разговорник guide (m) de conversation<br>
+кассета cassette (f)<br>
+видеокассета cassette (f) vidéo<br>
+CD, компакт-диск CD (m)<br>
+DVD-диск DVD (m)<br>
+алфавит alphabet (m)<br>
+говорить по буквам épeler (vt)<br>
+произношение prononciation (f)<br>
+акцент accent (m)<br>
+с акцентом avec un accent<br>
+без акцента sans accent<br>
+слово (единица речи) mot (m)<br>
+смысл (напр. слова) sens (m)<br>
+курсы cours (m pl)<br>
+записаться (на курсы) s'inscrire (vp)<br>
+преподаватель professeur (m)<br>
+перевод (процесс) traduction (f)<br>
+перевод (текст) traduction (f)<br>
+переводчик traducteur (m)<br>
+переводчик (устный) interprète (m)<br>
+полиглот polyglotte (m)<br>
+память mémoire (f)<br>
+<br>
+<span id="s147">147. Сказочные персонажи</span><br>
+Санта Клаус Père Noël (m)<br>
+Золушка Cendrillon (f)<br>
+русалка sirène (f)<br>
+Нептун Neptune (m)<br>
+волшебник magicien (m)<br>
+волшебница fée (f)<br>
+волшебный magique (adj)<br>
+волшебная палочка baguette (f) magique<br>
+сказка conte (m) de fées<br>
+чудо miracle (m)<br>
+гном gnome (m)<br>
+превратиться в … se transformer en …<br>
+привидение esprit (m)<br>
+призрак fantôme (m)<br>
+чудовище monstre (m)<br>
+дракон dragon (m)<br>
+великан géant (m)<br>
+<br>
+<span id="s148">148. Знаки зодиака</span><br>
+Овен Bélier (m)<br>
+Телец Taureau (m)<br>
+Близнецы Gémeaux (m pl)<br>
+Рак Cancer (m)<br>
+Лев Lion (m)<br>
+Дева Vierge (f)<br>
+Весы Balance (f)<br>
+Скорпион Scorpion (m)<br>
+Стрелец Sagittaire (m)<br>
+Козерог Capricorne (m)<br>
+Водолей Verseau (m)<br>
+Рыбы Poissons (m pl)<br>
+характер caractère (m)<br>
+черты характера traits (m pl) du caractère<br>
+поведение conduite (f)<br>
+гадать (о гадалке) dire la bonne aventure<br>
+гадалка diseuse (f) de bonne aventure<br>
+гороскоп horoscope (m)<br>
+<br>
+<span id="s149">149. Театр</span><br>
+театр théâtre (m)<br>
+опера opéra (m)<br>
+оперетта opérette (f)<br>
+балет ballet (m)<br>
+афиша (театральная) affiche (f)<br>
+труппа troupe (f)<br>
+гастроли tournée (f)<br>
+гастролировать être en tournée<br>
+репетировать répéter (vt)<br>
+репетиция répétition (f)<br>
+репертуар répertoire (m)<br>
+представление représentation (f)<br>
+спектакль spectacle (m)<br>
+пьеса pièce (f) de théâtre<br>
+билет billet (m)<br>
+билетная касса billetterie (f pl)<br>
+холл (в театре) hall (m)<br>
+гардероб vestiaire (m)<br>
+номерок (для пальто) jeton (m)<br>
+бинокль jumelles (f pl)<br>
+контролёр placeur (m)<br>
+партер parterre (m)<br>
+балкон balcon (m)<br>
+бельэтаж premier (m) balcon<br>
+ложа loge (f)<br>
+ряд rang (m)<br>
+место place (f)<br>
+публика public (m)<br>
+зритель spectateur (m)<br>
+хлопать (артистам) applaudir (vi)<br>
+аплодисменты applaudissements (m pl)<br>
+овации ovation (f)<br>
+сцена scène (f)<br>
+занавес rideau (m)<br>
+декорация décor (m)<br>
+кулисы coulisses (f pl)<br>
+сцена (действие) scène (f)<br>
+акт, действие acte (m)<br>
+антракт entracte (m)<br>
+актёр acteur (m)<br>
+актриса actrice (f)<br>
+<br>
+<span id="s150">150. Кино</span><br>
+кино (вид искусства) cinéma (m)<br>
+кино, фильм film (m)<br>
+серия (часть фильма) épisode (m)<br>
+детектив film (m) policier<br>
+боевик film (m) d'action<br>
+приключенческий фильм film (m) d'aventures<br>
+фантастический фильм film (m) de science-fiction<br>
+фильм ужасов film (m) d'horreur<br>
+кинокомедия comédie (f)<br>
+мелодрама mélodrame (m)<br>
+драма drame (m)<br>
+художественный фильм film (m) de fiction<br>
+документальный фильм documentaire (m)<br>
+мультфильм dessin (m) animé<br>
+немое кино cinéma (m) muet<br>
+роль rôle (m)<br>
+главная роль rôle (m) principal<br>
+играть (роль) jouer (vt)<br>
+кинозвезда vedette (f)<br>
+известный connu (adj)<br>
+знаменитый célèbre (adj)<br>
+популярный populaire (adj)<br>
+сценарий scénario (m)<br>
+сценарист scénariste (m)<br>
+режиссёр metteur (m) en scène<br>
+продюсер producteur (m)<br>
+ассистент assistant (m)<br>
+оператор opérateur (m)<br>
+каскадёр cascadeur (m)<br>
+дублёр doublure (f)<br>
+снимать фильм tourner un film<br>
+пробы audition (f)<br>
+съёмки tournage (m)<br>
+съёмочная группа équipe (f) de tournage<br>
+съёмочная площадка plateau (m) de tournage<br>
+кинокамера caméra (f)<br>
+кинотеатр cinéma (m)<br>
+экран écran (m)<br>
+показывать фильм donner un film<br>
+звуковая дорожка piste (f) sonore<br>
+специальные эффекты effets (m pl) spéciaux<br>
+субтитры sous-titres (m pl)<br>
+титры (имена актеров) générique (m)<br>
+перевод (с другого языка) traduction (f)<br>
+<br>
+<span id="s151">151. Изобразительное искусство</span><br>
+искусство art (m)<br>
+изящные искусства beaux-arts (m pl)<br>
+арт-галерея galerie (f) d'art<br>
+выставка картин exposition (f) d'art<br>
+живопись peinture (f)<br>
+графика graphique (f)<br>
+абстракционизм art (m) abstrait<br>
+импрессионизм impressionnisme (m)<br>
+картина tableau (m)<br>
+рисунок dessin (m)<br>
+плакат poster (m)<br>
+иллюстрация illustration (f)<br>
+миниатюра miniature (f)<br>
+копия copie (f)<br>
+репродукция reproduction (f)<br>
+мозаика mosaïque (f)<br>
+витраж vitrail (m)<br>
+фреска fresque (f)<br>
+гравюра gravure (f)<br>
+бюст buste (m)<br>
+скульптура sculpture (f)<br>
+статуя statue (f)<br>
+гипс plâtre (m)<br>
+из гипса en plâtre<br>
+портрет portrait (m)<br>
+автопортрет autoportrait (m)<br>
+пейзаж (картина) paysage (m)<br>
+натюрморт nature (f) morte<br>
+карикатура caricature (f)<br>
+набросок croquis (m)<br>
+краска peinture (f)<br>
+акварель (краска) aquarelle (f)<br>
+масло huile (f)<br>
+карандаш crayon (m)<br>
+тушь encre (f) de Chine<br>
+уголь fusain (m)<br>
+рисовать (карандашом) dessiner (vi, vt)<br>
+рисовать (красками) peindre (vi, vt)<br>
+позировать poser (vi)<br>
+натурщик modèle (m)<br>
+натурщица modèle (f)<br>
+художник peintre (m)<br>
+произведение œuvre (f) d'art<br>
+шедевр chef (m) d'œuvre<br>
+мастерская atelier (m) d'artiste<br>
+холст toile (f)<br>
+мольберт chevalet (m)<br>
+палитра palette (f)<br>
+рама (картины) encadrement (m)<br>
+реставрация restauration (f)<br>
+реставрировать restaurer (vt)<br>
+<br>
+<span id="s152">152. Литература. Поэзия</span><br>
+литература littérature (f)<br>
+автор auteur (m)<br>
+псевдоним pseudonyme (m)<br>
+книга livre (m)<br>
+том (издания) volume (m)<br>
+оглавление table (f) des matières<br>
+страница page (f)<br>
+главный герой protagoniste (m)<br>
+автограф autographe (m)<br>
+рассказ récit (m)<br>
+повесть nouvelle (f)<br>
+роман roman (m)<br>
+сочинение (литер.) œuvre (f) littéraire<br>
+басня fable (f)<br>
+детектив roman (m) policier<br>
+стихотворение vers (m)<br>
+поэзия poésie (f)<br>
+поэма poème (m)<br>
+поэт poète (m)<br>
+беллетристика belles-lettres (f pl)<br>
+научная фантастика science-fiction (f)<br>
+приключения aventures (f pl)<br>
+учебная литература littérature (f) didactique<br>
+детская литература littérature (f) pour enfants<br>
+<br>
+<span id="s153">153. Цирк</span><br>
+цирк cirque (m)<br>
+цирк-шапито chapiteau (m)<br>
+программа programme (m)<br>
+представление représentation (f)<br>
+номер (выступление) numéro (m)<br>
+арена arène (f)<br>
+пантомима pantomime (f)<br>
+клоун clown (m)<br>
+акробат acrobate (m)<br>
+акробатика acrobatie (f)<br>
+гимнаст gymnaste (m)<br>
+гимнастика gymnastique (f)<br>
+сальто salto (m)<br>
+атлет (силач) hercule (m)<br>
+укротитель dompteur (m)<br>
+наездник écuyer (m)<br>
+ассистент assistant (m)<br>
+трюк truc (m)<br>
+фокус tour (m) de passe-passe<br>
+фокусник magicien (m)<br>
+жонглёр jongleur (m)<br>
+жонглировать jongler (vi)<br>
+дрессировщик dresseur (m)<br>
+дрессировка dressage (m)<br>
+дрессировать dresser (vt)<br>
+<br>
+<span id="s154">154. Музыка. Эстрада</span><br>
+музыка musique (f)<br>
+музыкант musicien (m)<br>
+музыкальный инструмент instrument (m) de musique<br>
+играть на … jouer de …<br>
+гитара guitare (f)<br>
+скрипка violon (m)<br>
+виолончель violoncelle (m)<br>
+контрабас contrebasse (f)<br>
+арфа harpe (f)<br>
+пианино piano (m)<br>
+рояль piano (m) à queue<br>
+оргáн orgue (m)<br>
+духовые инструменты instruments (m pl) à vent<br>
+гобой hautbois (m)<br>
+саксофон saxophone (m)<br>
+кларнет clarinette (f)<br>
+флейта flûte (f)<br>
+труба trompette (f)<br>
+аккордеон accordéon (m)<br>
+барабан tambour (m)<br>
+дуэт duo (m)<br>
+трио trio (m)<br>
+квартет quartet (m)<br>
+хор chœur (m)<br>
+оркестр orchestre (m)<br>
+поп-музыка musique (f) pop<br>
+рок-музыка musique (f) rock<br>
+рок-группа groupe (m) de rock<br>
+джаз jazz (m)<br>
+кумир idole (f)<br>
+поклонник admirateur (m)<br>
+концерт concert (m)<br>
+симфония symphonie (f)<br>
+сочинение (муз.) œuvre (f) musicale<br>
+сочинить (стихи, песню) composer (vt)<br>
+пение chant (m)<br>
+песня chanson (f)<br>
+мелодия mélodie (f)<br>
+ритм rythme (m)<br>
+блюз blues (m)<br>
+ноты notes (f pl)<br>
+палочка (дирижёрская) baguette (f)<br>
+смычок archet (m)<br>
+струна corde (f)<br>
+футляр étui (m)<br>
+<br>
+<span id="s155">155. Турпоездка</span><br>
+туризм tourisme (m)<br>
+турист touriste (m)<br>
+путешествие voyage (m)<br>
+приключение aventure (f)<br>
+поездка voyage (m)<br>
+отпуск vacances (f pl)<br>
+быть в отпуске être en vacances<br>
+отдых repos (m)<br>
+поезд train (m)<br>
+поездом en train<br>
+самолёт avion (m)<br>
+самолётом en avion<br>
+на автомобиле en voiture<br>
+на корабле en bateau<br>
+багаж bagage (m)<br>
+чемодан malle (f)<br>
+тележка для багажа chariot (m)<br>
+паспорт passeport (m)<br>
+виза visa (m)<br>
+билет (на поезд и т.п.) ticket (m)<br>
+авиабилет billet (m) d'avion<br>
+путеводитель guide (m)<br>
+карта (географ.) carte (f)<br>
+местность région (f)<br>
+место endroit (m)<br>
+экзотика exotisme (m)<br>
+экзотический exotique (adj)<br>
+удивительный étonnant (adj)<br>
+группа groupe (m)<br>
+экскурсия excursion (f)<br>
+экскурсовод guide (m)<br>
+<br>
+<span id="s156">156. Гостиница</span><br>
+гостиница hôtel (m)<br>
+мотель motel (m)<br>
+3 звезды 3 étoiles<br>
+5 звёзд 5 étoiles<br>
+остановиться (в отеле) descendre (vi)<br>
+номер (в гостинице) chambre (f)<br>
+одноместный номер chambre (f) simple<br>
+двухместный номер chambre (f) double<br>
+бронировать номер réserver une chambre<br>
+полупансион demi-pension (f)<br>
+полный пансион pension (f) complète<br>
+с ванной avec une salle de bain<br>
+с душем avec une douche<br>
+спутниковое телевидение télévision (f) par satellite<br>
+кондиционер climatiseur (m)<br>
+полотенце serviette (f)<br>
+ключ clé, clef (f)<br>
+администратор administrateur (m)<br>
+горничная femme (f) de chambre<br>
+носильщик porteur (m)<br>
+портье portier (m)<br>
+ресторан restaurant (m)<br>
+бар bar (m)<br>
+завтрак petit déjeuner (m)<br>
+ужин dîner (m)<br>
+шведский стол buffet (m)<br>
+вестибюль hall (m)<br>
+лифт ascenseur (m)<br>
+НЕ БЕСПОКОИТЬ PRIÈRE DE NE PAS DÉRANGER<br>
+НЕ КУРИТЬ! DÉFENSE DE FUMER<br>
+<br>
+<span id="s157">157. Книга. Чтение</span><br>
+книга livre (m)<br>
+автор auteur (m)<br>
+писатель écrivain (m)<br>
+написать (книгу) écrire (vt)<br>
+читатель lecteur (m)<br>
+читать lire (vi, vt)<br>
+чтение lecture (f)<br>
+про себя (читать) à part soi<br>
+вслух à haute voix<br>
+издавать (книгу) éditer (vt)<br>
+издание édition (f)<br>
+издатель éditeur (m)<br>
+издательство maison (f) d'édition<br>
+выйти (о книге) paraître (vi)<br>
+выход (книги) sortie (f)<br>
+тираж (книги) tirage (m)<br>
+книжный магазин librairie (f)<br>
+библиотека bibliothèque (f)<br>
+повесть nouvelle (f)<br>
+рассказ récit (m)<br>
+роман roman (m)<br>
+детектив roman (m) policier<br>
+мемуары mémoires (m pl)<br>
+легенда légende (f)<br>
+миф mythe (m)<br>
+стихи vers (m pl)<br>
+автобиография autobiographie (f)<br>
+избранное les œuvres choisies<br>
+фантастика (научная) science-fiction (f)<br>
+название titre (m)<br>
+введение introduction (f)<br>
+титульный лист page (f) de titre<br>
+глава (книги) chapitre (m)<br>
+отрывок extrait (m)<br>
+эпизод épisode (m)<br>
+сюжет sujet (m)<br>
+содержание (список) sommaire (m)<br>
+оглавление table (f) des matières<br>
+главный герой protagoniste (m)<br>
+том volume (m)<br>
+обложка (книги) couverture (f)<br>
+переплёт reliure (f)<br>
+закладка marque-page (m)<br>
+страница page (f)<br>
+листать feuilleter (vt)<br>
+поля (на странице) marges (f pl)<br>
+пометка annotation (f)<br>
+примечание note (f) de bas de page<br>
+текст texte (m)<br>
+шрифт police (f)<br>
+опечатка faute (f) d'impression<br>
+перевод traduction (f)<br>
+переводить traduire (vt)<br>
+подлинник original (m)<br>
+знаменитый célèbre (adj)<br>
+неизвестный inconnu (adj)<br>
+интересный intéressant (adj)<br>
+бестселлер best-seller (m)<br>
+словарь dictionnaire (m)<br>
+учебник manuel (m)<br>
+энциклопедия encyclopédie (f)<br>
+<br>
+<span id="s158">158. Охота. Рыбалка</span><br>
+охота chasse (f)<br>
+охотиться chasser (vi, vt)<br>
+охотник chasseur (m)<br>
+стрелять tirer (vi)<br>
+ружьё fusil (m)<br>
+патрон cartouche (f)<br>
+дробь grains (m pl) de plomb<br>
+капкан piège (m) à mâchoires<br>
+ловушка piège (m)<br>
+ставить капкан mettre un piège<br>
+браконьер braconnier (m)<br>
+дичь gibier (m)<br>
+охотничья собака chien (m) de chasse<br>
+сафари safari (m)<br>
+чучело animal (m) empaillé<br>
+рыбак pêcheur (m)<br>
+рыбалка pêche (f)<br>
+ловить рыбу pêcher (vi)<br>
+удочка canne (f) à pêche<br>
+леска ligne (f) de pêche<br>
+крючок hameçon (m)<br>
+поплавок flotteur (m)<br>
+наживка amorce (f)<br>
+забросить удочку lancer la ligne<br>
+клевать (о рыбе) mordre (vt)<br>
+улов pêche (f)<br>
+прорубь trou (m) dans la glace<br>
+сеть filet (m)<br>
+лодка barque (f)<br>
+ловить сетью pêcher au filet<br>
+забрасывать сеть jeter un filet<br>
+вытаскивать сеть retirer le filet<br>
+китобой baleinier (m)<br>
+китобойное судно baleinière (f)<br>
+гарпун harpon (m)<br>
+<br>
+<span id="s159">159. Игры. Бильярд</span><br>
+бильярд billard (m)<br>
+бильярдная salle (f) de billard<br>
+бильярдный шар bille (f) de billard<br>
+загнать шар empocher une bille<br>
+кий queue (f)<br>
+луза poche (f)<br>
+<br>
+<span id="s160">160. Игры. Карты</span><br>
+бубны carreau (m)<br>
+пики pique (m)<br>
+червы cœur (m)<br>
+трефы trèfle (m)<br>
+туз as (m)<br>
+король roi (m)<br>
+дама dame (f)<br>
+валет valet (m)<br>
+карта игральная carte (f)<br>
+карты jeu (m) de cartes<br>
+козырь atout (m)<br>
+колода paquet (m) de cartes<br>
+очко (в игре) point (m)<br>
+сдавать (карты) distribuer (vt)<br>
+тасовать battre les cartes<br>
+ход (в игре) tour (m)<br>
+шулер tricheur (m)<br>
+<br>
+<span id="s161">161. Казино</span><br>
+казино casino (m)<br>
+рулетка roulette (f)<br>
+ставка mise (f)<br>
+делать ставки miser (vt)<br>
+красное rouge (m)<br>
+чёрное noir (m)<br>
+ставить на красное miser sur le rouge<br>
+ставить на чёрное miser sur le noir<br>
+крупье croupier (m)<br>
+вращать барабан faire tourner la roue<br>
+правила игры règles (f pl) du jeu<br>
+фишка fiche (f)<br>
+выиграть gagner (vi, vt)<br>
+выигрыш gain (m)<br>
+проиграть perdre (vi)<br>
+проигрыш perte (f)<br>
+игрок joueur (m)<br>
+блэк джек black-jack (m)<br>
+игра в кости jeu (m) de dés<br>
+кости dés (m pl)<br>
+игральный автомат machine (f) à sous<br>
+<br>
+<span id="s162">162. Отдых. Игры. Разное</span><br>
+гулять (прогуливаться) se promener (vp)<br>
+прогулка (пешком) promenade (f)<br>
+прогулка (поездка) tour (m), promenade (f)<br>
+приключение aventure (f)<br>
+пикник pique-nique (m)<br>
+игра jeu (m)<br>
+игрок joueur (m)<br>
+партия (в игре) partie (f)<br>
+коллекционер collectionneur (m)<br>
+коллекционировать collectionner (vt)<br>
+коллекция collection (f)<br>
+кроссворд mots (m pl) croisés<br>
+ипподром hippodrome (m)<br>
+дискотека discothèque (f)<br>
+сауна sauna (m)<br>
+лотерея loterie (f)<br>
+поход trekking (m)<br>
+лагерь camp (m)<br>
+палатка tente (f)<br>
+компас boussole (f)<br>
+турист (в походе) campeur (m)<br>
+смотреть (телевизор) regarder (vt)<br>
+телезритель téléspectateur (m)<br>
+телепередача émission (f) de télé<br>
+<br>
+<span id="s163">163. Фотография</span><br>
+фотоаппарат appareil (m) photo<br>
+фото, фотография photo (f)<br>
+фотограф photographe (m)<br>
+фотостудия studio (m) de photo<br>
+фотоальбом album (m) de photos<br>
+объектив objectif (m)<br>
+телеобъектив téléobjectif (m)<br>
+фильтр filtre (m)<br>
+линза lentille (f)<br>
+оптика optique (f)<br>
+диафрагма diaphragme (m)<br>
+выдержка temps (m) de pose<br>
+видоискатель viseur (m)<br>
+цифровая камера appareil (m) photo numérique<br>
+штатив trépied (m)<br>
+вспышка flash (m)<br>
+фотографировать photographier (vt)<br>
+снимать (в фото) prendre en photo<br>
+фотографироваться se faire prendre en photo<br>
+фокус mise (f) au point<br>
+наводить на резкость mettre au point<br>
+резкий (фото) net (adj)<br>
+резкость netteté (f)<br>
+контраст contraste (m)<br>
+контрастный contrasté (adj)<br>
+снимок (фото) épreuve (f)<br>
+негатив négatif (m)<br>
+фотоплёнка pellicule (f)<br>
+кадр image (f)<br>
+печатать tirer (vt)<br>
+<br>
+<span id="s164">164. Пляж</span><br>
+пляж plage (f)<br>
+песок sable (m)<br>
+пустынный (пляж) désert (adj)<br>
+загар bronzage (m)<br>
+загорать se bronzer (vp)<br>
+загорелый bronzé (adj)<br>
+крем для загара crème (f) solaire<br>
+бикини bikini (m)<br>
+купальник maillot (m) de bain<br>
+плавки slip (m) de bain<br>
+бассейн piscine (f)<br>
+плавать nager (vi)<br>
+душ douche (f)<br>
+переодеваться se changer (vp)<br>
+полотенце serviette (f)<br>
+лодка barque (f)<br>
+катер canot (m) à moteur<br>
+водные лыжи ski (m) nautique<br>
+водный велосипед pédalo (m)<br>
+серфинг surf (m)<br>
+серфингист surfeur (m)<br>
+акваланг scaphandre (m) autonome<br>
+ласты palmes (f pl)<br>
+маска masque (m)<br>
+ныряльщик plongeur (m)<br>
+нырять plonger (vi)<br>
+под водой sous l'eau<br>
+зонт parasol (m)<br>
+шезлонг chaise (f) longue<br>
+очки (от солнца) lunettes (f pl) de soleil<br>
+плавательный матрац matelas (m) pneumatique<br>
+играть jouer (vi)<br>
+купаться se baigner (vp)<br>
+мяч ballon (m) de plage<br>
+надувать gonfler (vt)<br>
+надувной (~ матрас) gonflable (adj)<br>
+волна vague (f)<br>
+буй bouée (f)<br>
+тонуть se noyer (vp)<br>
+спасать sauver (vt)<br>
+спасатель maître nageur (m)<br>
+спасательный жилет gilet (m) de sauvetage<br>
+наблюдать observer (vt)<br>
+<br>
+<span id="s165">165. Компьютер</span><br>
+компьютер ordinateur (m)<br>
+ноутбук PC (m) portable<br>
+включить allumer (vt)<br>
+выключить éteindre (vt)<br>
+клавиатура clavier (m)<br>
+клавиша touche (f)<br>
+мышь souris (f)<br>
+коврик для мыши tapis (m) de souris<br>
+кнопка bouton (m)<br>
+курсор curseur (m)<br>
+монитор moniteur (m)<br>
+экран écran (m)<br>
+жёсткий диск disque (m) dur<br>
+объём жесткого диска capacité (f) du disque dur<br>
+память mémoire (f)<br>
+оперативная память mémoire (f) vive<br>
+файл fichier (m)<br>
+папка (комп.) dossier (m)<br>
+открыть ouvrir (vt)<br>
+закрыть fermer (vt)<br>
+сохранить sauvegarder (vt)<br>
+удалить supprimer (vt)<br>
+скопировать copier (vt)<br>
+сортировать trier (vt)<br>
+переписать (файл) copier (vt)<br>
+программа programme (m)<br>
+программное обеспечение logiciel (m)<br>
+программист programmeur (m)<br>
+программировать programmer (vt)<br>
+хакер hacker (m)<br>
+пароль mot (m) de passe<br>
+вирус virus (m)<br>
+обнаружить découvrir (vt)<br>
+байт bit (m)<br>
+мегабайт mégabit (m)<br>
+данные données (f pl)<br>
+база данных base (f) de données<br>
+кабель câble (m)<br>
+отсоединить déconnecter (vt)<br>
+подсоединить connecter (vt)<br>
+<br>
+<span id="s166">166. Интернет. E-mail</span><br>
+интернет Internet (m)<br>
+браузер navigateur (m)<br>
+поисковый ресурс moteur (m) de recherche<br>
+провайдер fournisseur (m) d'accès<br>
+веб-мастер webmestre (m)<br>
+веб-сайт site (m) web<br>
+веб-страница page (f) web<br>
+адрес adresse (f)<br>
+адресная книга carnet (m) d'adresses<br>
+почтовый ящик boîte (f) de réception<br>
+почта (сообщения) courrier (m)<br>
+сообщение message (m)<br>
+входящие сообщения messages (pl) entrants<br>
+исходящие сообщения messages (pl) sortants<br>
+отправитель expéditeur (m)<br>
+отправить envoyer (vt)<br>
+отправка (письма) envoi (m)<br>
+получатель destinataire (m)<br>
+получить recevoir (vt)<br>
+переписка correspondance (f)<br>
+переписываться être en correspondance<br>
+файл fichier (m)<br>
+скачать (скопировать) télécharger (vt)<br>
+создать créer (vt)<br>
+удалить supprimer (vt)<br>
+удалённый (о файле) supprimé (adj)<br>
+связь connexion (f)<br>
+скорость vitesse (f)<br>
+модем modem (m)<br>
+доступ accès (m)<br>
+порт (комп.) port (m)<br>
+подключение connexion (f)<br>
+подключиться se connecter à …<br>
+выбрать sélectionner (vt)<br>
+искать rechercher (vt)<br>
+<br>
+<span id="s167">167. Электричество</span><br>
+электричество électricité (f)<br>
+электрический électrique (adj)<br>
+электростанция centrale (f) électrique<br>
+энергия énergie (f)<br>
+электроэнергия énergie (f) électrique<br>
+лампочка ampoule (f)<br>
+фонарь (ручной) torche (f)<br>
+фонарь (уличный) réverbère (m)<br>
+свет (электричество) lumière (f)<br>
+включать allumer (vt)<br>
+выключать éteindre (vt)<br>
+погасить свет éteindre la lumière<br>
+перегореть (о лампочке) être grillé<br>
+короткое замыкание court-circuit (m)<br>
+обрыв (провода) rupture (f)<br>
+контакт contact (m)<br>
+выключатель interrupteur (m)<br>
+розетка prise (f)<br>
+вилка fiche (f)<br>
+удлинитель rallonge (f)<br>
+предохранитель fusible (m)<br>
+провод fil (m)<br>
+проводка installation (f) électrique<br>
+ампер ampère (m)<br>
+сила тока intensité (f) du courant<br>
+вольт volt (m)<br>
+напряжение tension (f)<br>
+электроприбор appareil (m) électrique<br>
+индикатор indicateur (m)<br>
+электрик électricien (m)<br>
+паять souder (vt)<br>
+паяльник fer (m) à souder<br>
+ток courant (m)<br>
+<br>
+<span id="s168">168. Инструменты</span><br>
+инструмент outil (m)<br>
+инструменты outils (m pl)<br>
+оборудование équipement (m)<br>
+молоток marteau (m)<br>
+отвёртка tournevis (m)<br>
+топор hache (f)<br>
+пила scie (f)<br>
+пилить scier (vt)<br>
+рубанок rabot (m)<br>
+строгать raboter (vt)<br>
+паяльник fer (m) à souder<br>
+паять souder (vt)<br>
+напильник lime (f)<br>
+клещи tenailles (f pl)<br>
+плоскогубцы pince (f) plate<br>
+стамеска ciseau (m)<br>
+сверло foret (m)<br>
+дрель perceuse (f)<br>
+сверлить percer (vt)<br>
+нож couteau (m)<br>
+карманный нож canif (m)<br>
+складной нож pliant (adj)<br>
+лезвие (ножа) lame (f)<br>
+острый (нож и т.п.) bien affilé (adj)<br>
+тупой émoussé (adj)<br>
+затупиться s'émousser (vp)<br>
+точить affiler (vt)<br>
+болт boulon (m)<br>
+гайка écrou (m)<br>
+резьба (на винте) filetage (m)<br>
+шуруп vis (f) à bois<br>
+гвоздь clou (m)<br>
+шляпка (гвоздя) tête (f) de clou<br>
+линейка règle (f)<br>
+рулетка mètre (m) à ruban<br>
+уровень (инструмент) niveau (m) à bulle<br>
+лупа loupe (f)<br>
+измерительный прибор appareil (m) de mesure<br>
+измерять mesurer (vt)<br>
+шкала échelle (f)<br>
+показание (прибора) relevé (m)<br>
+компрессор compresseur (m)<br>
+микроскоп microscope (m)<br>
+насос pompe (f)<br>
+робот robot (m)<br>
+лазер laser (m)<br>
+гаечный ключ clé (f) de serrage<br>
+лента-скотч ruban (m) adhésif<br>
+клей colle (f)<br>
+наждачная бумага papier (m) d'émeri<br>
+пружина ressort (m)<br>
+магнит aimant (m)<br>
+перчатки gants (m pl)<br>
+верёвка corde (f)<br>
+шнур (верёвка) cordon (m)<br>
+провод fil (m)<br>
+кабель câble (m)<br>
+кувалда masse (f)<br>
+лом pic (m)<br>
+лестница (переносная) escabeau (m)<br>
+стремянка échelle (f) double<br>
+закручивать visser (vt)<br>
+откручивать dévisser (vt)<br>
+зажимать serrer (vt)<br>
+приклеивать coller (vt)<br>
+резать couper (vt)<br>
+неисправность défaut (m)<br>
+починка réparation (f)<br>
+ремонтировать réparer (vt)<br>
+регулировать (прибор) régler (vt)<br>
+проверять vérifier (vt)<br>
+проверка vérification (f)<br>
+показание (счётчика) relevé (m)<br>
+надёжный (механизм) fiable (adj)<br>
+сложный complexe (adj)<br>
+ржаветь rouiller (vi)<br>
+ржавый rouillé (adj)<br>
+ржавчина rouille (f)<br>
+<br>
+<span id="s169">169. Самолёт</span><br>
+самолёт avion (m)<br>
+авиабилет billet (m) d'avion<br>
+авиакомпания compagnie (f) aérienne<br>
+аэропорт aéroport (m)<br>
+сверхзвуковой supersonique (adj)<br>
+командир корабля commandant (m) de bord<br>
+экипаж équipage (m)<br>
+пилот pilote (m)<br>
+стюардесса hôtesse (f) de l'air<br>
+штурман navigateur (m)<br>
+крылья ailes (f pl)<br>
+хвост queue (f)<br>
+кабина cabine (f)<br>
+двигатель moteur (m)<br>
+шасси train (m) d'atterrissage<br>
+турбина turbine (f)<br>
+пропеллер hélice (f)<br>
+чёрный ящик boîte (f) noire<br>
+штурвал gouvernail (m)<br>
+горючее carburant (m)<br>
+инструкция по безопасности consigne (f) de sécurité<br>
+кислородная маска masque (m) à oxygène<br>
+униформа uniforme (f)<br>
+спасательный жилет gilet (m) de sauvetage<br>
+парашют parachute (m)<br>
+взлёт décollage (m)<br>
+взлетать décoller (vi)<br>
+взлётная полоса piste (f) de décollage<br>
+видимость visibilité (f)<br>
+полёт vol (m)<br>
+высота altitude (f)<br>
+воздушная яма trou (m) d'air<br>
+место place (f)<br>
+наушники écouteurs (m pl)<br>
+откидной столик tablette (f)<br>
+иллюминатор hublot (m)<br>
+проход (между креслами) couloir (m)<br>
+<br>
+<span id="s170">170. Поезд</span><br>
+поезд train (m)<br>
+электричка train (m) de banlieue<br>
+скорый поезд TGV (m)<br>
+тепловоз locomotive (f) diesel<br>
+паровоз locomotive (f) à vapeur<br>
+вагон wagon (m)<br>
+вагон-ресторан wagon-restaurant (m)<br>
+рельсы rails (m pl)<br>
+железная дорога chemin (m) de fer<br>
+шпала traverse (f)<br>
+платформа quai (m)<br>
+путь voie (f)<br>
+семафор sémaphore (m)<br>
+станция station (f)<br>
+машинист conducteur (m) de train<br>
+носильщик porteur (m)<br>
+проводник steward (m)<br>
+пассажир passager (m)<br>
+контролёр contrôleur (m)<br>
+коридор (в поезде) couloir (m)<br>
+стоп-кран frein (m) d'urgence<br>
+купе compartiment (m)<br>
+полка (для лежания) couchette (f)<br>
+полка верхняя couchette (f) d'en haut<br>
+полка нижняя couchette (f) d'en bas<br>
+постельное бельё linge (m) de lit<br>
+билет ticket (m)<br>
+расписание horaire (m)<br>
+табло (расписание) tableau (m) d'informations<br>
+отходить partir (vi)<br>
+отправление (поезда) départ (m)<br>
+прибывать arriver (vi)<br>
+прибытие arrivée (f)<br>
+приехать поездом arriver en train<br>
+сесть на поезд prendre le train<br>
+сойти с поезда descendre du train<br>
+крушение accident (m) ferroviaire<br>
+сойти с рельс dérailler (vi)<br>
+паровоз locomotive (f) à vapeur<br>
+кочегар chauffeur (m)<br>
+топка chauffe (f)<br>
+уголь charbon (m)<br>
+<br>
+<span id="s171">171. Корабль</span><br>
+корабль bateau (m)<br>
+судно navire (m)<br>
+пароход bateau (m) à vapeur<br>
+теплоход paquebot (m)<br>
+лайнер bateau (m) de croisière<br>
+крейсер croiseur (m)<br>
+яхта yacht (m)<br>
+буксир remorqueur (m)<br>
+баржа péniche (f)<br>
+паром ferry (m)<br>
+парусник voilier (m)<br>
+бригантина brigantin (m)<br>
+ледокол brise-glace (m)<br>
+лодка подводная sous-marin (m)<br>
+лодка canot (m) à rames<br>
+шлюпка dinghy (m)<br>
+шлюпка спасательная canot (m) de sauvetage<br>
+катер canot (m) à moteur<br>
+капитан capitaine (m)<br>
+матрос matelot (m)<br>
+моряк marin (m)<br>
+экипаж équipage (m)<br>
+боцман maître (m) d'équipage<br>
+юнга mousse (m)<br>
+кок cuisinier (m) du bord<br>
+судовой врач médecin (m) de bord<br>
+палуба pont (m)<br>
+мачта mât (m)<br>
+парус voile (f)<br>
+трюм cale (f)<br>
+нос (корабля) proue (f)<br>
+корма poupe (f)<br>
+весло rame (f)<br>
+винт hélice (f)<br>
+каюта cabine (f)<br>
+кают-компания carré (m) des officiers<br>
+машинное отделение salle (f) des machines<br>
+капитанский мостик passerelle (f)<br>
+радиорубка cabine (f) de T.S.F.<br>
+волна (радио) onde (f)<br>
+судовой журнал journal (m) de bord<br>
+подзорная труба longue-vue (f)<br>
+колокол cloche (f)<br>
+флаг pavillon (m)<br>
+канат grosse corde (f) tressée<br>
+узел (завязать ~) nœud (m) marin<br>
+поручень rampe (f)<br>
+трап passerelle (f)<br>
+якорь ancre (f)<br>
+поднять якорь lever l'ancre<br>
+бросить якорь jeter l'ancre<br>
+якорная цепь chaîne (f) d'ancrage<br>
+порт port (m)<br>
+причал embarcadère (m)<br>
+причаливать accoster (vi)<br>
+отчаливать larguer les amarres<br>
+путешествие voyage (m)<br>
+круиз croisière (f)<br>
+курс cap (m)<br>
+маршрут itinéraire (m)<br>
+фарватер chenal (m)<br>
+мель bas-fond (m)<br>
+сесть на мель échouer sur un bas-fond<br>
+буря tempête (f)<br>
+сигнал signal (m)<br>
+тонуть (о корабле) sombrer (vi)<br>
+Человек за бортом! Un homme à la mer!<br>
+SOS SOS (m)<br>
+спасательный круг bouée (f) de sauvetage<br>
+<br>
+<span id="s172">172. Аэропорт</span><br>
+аэропорт aéroport (m)<br>
+самолёт avion (m)<br>
+авиакомпания compagnie (f) aérienne<br>
+диспетчер contrôleur (m) aérien<br>
+вылет départ (m)<br>
+прилёт arrivée (f)<br>
+прилететь arriver (vi)<br>
+время вылета temps (m) de départ<br>
+время прилёта temps (m) d'arrivée<br>
+задерживаться (о рейсе) être retardé<br>
+задержка вылета retard (m) de l'avion<br>
+информационное табло tableau (m) d'informations<br>
+информация information (f)<br>
+объявлять annoncer (vt)<br>
+рейс vol (m)<br>
+таможня douane (f)<br>
+таможенник douanier (m)<br>
+таможенная декларация déclaration (f) de douane<br>
+заполнить (декларацию) remplir (vt)<br>
+заполнить декларацию remplir la déclaration<br>
+паспортный контроль contrôle (m) de passeport<br>
+багаж bagage (m)<br>
+ручная кладь bagage (m) à main<br>
+розыск багажа service des objets trouvés<br>
+тележка (для багажа) chariot (m)<br>
+посадка atterrissage (m)<br>
+посадочная полоса piste (f) d'atterrissage<br>
+садиться (о самолёте) atterrir (vi)<br>
+трап (к самолету) escalier (m) d'avion<br>
+регистрация enregistrement (m)<br>
+стойка регистрации comptoir (m) d'enregistrement<br>
+зарегистрироваться s'enregistrer (vp)<br>
+посадочный талон carte (f) d'embarquement<br>
+выход (на посадку) porte (f) d'embarquement<br>
+транзит transit (m)<br>
+ждать attendre (vt)<br>
+зал ожидания salle (f) d'attente<br>
+провожать raccompagner (vt)<br>
+прощаться dire au revoir<br>
+<br>
+<span id="s173">173. Велосипед. Мотоцикл</span><br>
+велосипед vélo (m)<br>
+мотороллер scooter (m)<br>
+мотоцикл moto (f)<br>
+ехать на велосипеде faire du vélo<br>
+руль (велосипеда) guidon (m)<br>
+педаль pédale (f)<br>
+тормоза freins (m pl)<br>
+седло selle (f)<br>
+насос pompe (f)<br>
+багажник porte-bagages (m)<br>
+фонарь phare (m)<br>
+шлем casque (m)<br>
+колесо roue (f)<br>
+крыло garde-boue (m)<br>
+обод jante (f)<br>
+спица rayon (m)<br>
+<br>
+<span id="s174">174. Автомобиль. Виды</span><br>
+автомобиль automobile (f)<br>
+спортивный автомобиль voiture (f) de sport<br>
+лимузин limousine (f)<br>
+внедорожник, джип tout-terrain (m)<br>
+кабриолет cabriolet (m)<br>
+микроавтобус minibus (m)<br>
+скорая помощь ambulance (f)<br>
+снегоуборочная машина chasse-neige (m)<br>
+грузовик camion (m)<br>
+бензовоз camion-citerne (m)<br>
+фургон fourgon (m)<br>
+тягач tracteur (m) routier<br>
+прицеп remorque (f)<br>
+комфортабельный confortable (adj)<br>
+подержанный d'occasion (adj)<br>
+<br>
+<span id="s175">175. Автомобиль. Кузов</span><br>
+капот capot (m)<br>
+крыло aile (f)<br>
+крыша toit (m)<br>
+ветровое стекло pare-brise (m)<br>
+зеркало заднего вида rétroviseur (m)<br>
+омыватель lave-glace (m)<br>
+щетки стеклоочистителя essuie-glace (m)<br>
+боковое стекло fenêtre (f) latéral<br>
+стеклоподъёмник lève-glace (m)<br>
+антенна antenne (f)<br>
+люк toit (m) ouvrant<br>
+бампер pare-chocs (m)<br>
+багажник coffre (m)<br>
+багажник (на крыше) galerie (f) de toit<br>
+дверца portière (f)<br>
+ручка (двери) poignée (f)<br>
+замок serrure (f)<br>
+номер (авто) plaque (f) d'immatriculation<br>
+глушитель silencieux (m)<br>
+бензобак réservoir (m) d'essence<br>
+выхлопная труба pot (m) d'échappement<br>
+газ accélérateur (m)<br>
+педаль pédale (f)<br>
+педаль газа pédale (f) d'accélérateur<br>
+тормоз frein (m)<br>
+педаль тормоза pédale (f) de frein<br>
+тормозить freiner (vi)<br>
+стояночный тормоз frein (m) à main<br>
+сцепление embrayage (m)<br>
+педаль сцепления pédale (f) d'embrayage<br>
+диск сцепления disque (m) d'embrayage<br>
+амортизатор amortisseur (m)<br>
+колесо roue (f)<br>
+запасное колесо roue (f) de rechange<br>
+покрышка, шина pneu (m)<br>
+колпак (на колесе) enjoliveur (m)<br>
+ведущие колёса roues (f pl) motrices<br>
+переднеприводный à traction avant<br>
+заднеприводный à traction arrière<br>
+полноприводный à traction intégrale<br>
+коробка передач boîte (f) de vitesses<br>
+автоматический automatique (adj)<br>
+механический mécanique (adj)<br>
+рычаг коробки передач levier (m) de vitesse<br>
+фара phare (m)<br>
+фары (свет) feux (m pl)<br>
+ближний свет feux (m pl) de croisement<br>
+дальний свет feux (m pl) de route<br>
+стоп-сигнал feux (m pl) stop<br>
+габаритные огни feux (m pl) de position<br>
+аварийные огни feux (m pl) de détresse<br>
+противотуманные фары feux (m pl) de brouillard<br>
+указатель поворота clignotant (m)<br>
+фонарь заднего хода feux (m pl) de recul<br>
+<br>
+<span id="s176">176. Автомобиль. Салон</span><br>
+салон (автомобиля) habitacle (m)<br>
+кожаный en cuir (adj)<br>
+велюровый en velours (adj)<br>
+обивка revêtement (m)<br>
+прибор instrument (m)<br>
+приборный щиток tableau (m) de bord<br>
+спидометр indicateur (m) de vitesse<br>
+стрелка aiguille (f)<br>
+счётчик километража compteur (m) de kilomètres<br>
+датчик indicateur (m)<br>
+уровень (напр. масла) niveau (m)<br>
+лампочка (индикатор) témoin (m)<br>
+руль, рулевое колесо volant (m)<br>
+сигнал (клаксон) klaxon (m)<br>
+кнопка bouton (m)<br>
+переключатель interrupteur (m)<br>
+сиденье siège (m)<br>
+спинка (сиденья) dossier (m)<br>
+подголовник appui-tête (m)<br>
+ремень безопасности ceinture (f) de sécurité<br>
+пристегнуть ремень mettre la ceinture<br>
+регулировка réglage (m)<br>
+воздушная подушка airbag (m)<br>
+кондиционер climatiseur (m)<br>
+радио radio (f)<br>
+СD-проигрыватель lecteur (m) de CD<br>
+включить (приёмник) allumer (vt)<br>
+антенна antenne (f)<br>
+отделение для перчаток boîte (f) à gants<br>
+пепельница cendrier (m)<br>
+<br>
+<span id="s177">177. Автомобиль. Двигатель</span><br>
+двигатель, мотор moteur (m)<br>
+дизельный diesel (adj)<br>
+бензиновый à essence (adj)<br>
+объём двигателя capacité (f) du moteur<br>
+мощность puissance (f)<br>
+лошадиная сила cheval-vapeur (m)<br>
+поршень piston (m)<br>
+цилиндр cylindre (m)<br>
+клапан soupape (f)<br>
+инжектор injecteur (m)<br>
+генератор générateur (m)<br>
+карбюратор carburateur (m)<br>
+масло моторное huile (f) moteur<br>
+радиатор radiateur (m)<br>
+охлаждающая жидкость liquide (m) de refroidissement<br>
+вентилятор ventilateur (m)<br>
+аккумулятор batterie (f)<br>
+стартер starter (m)<br>
+зажигание allumage (m)<br>
+свеча зажигания bougie (f) d'allumage<br>
+клемма borne (f)<br>
+плюс borne (f) positive<br>
+минус borne (f) négative<br>
+предохранитель fusible (m)<br>
+воздушный фильтр filtre (m) à air<br>
+масляный фильтр filtre (m) à huile<br>
+топливный фильтр filtre (m) à essence<br>
+<br>
+<span id="s178">178. Автомобиль. Авария. Ремонт</span><br>
+авария accident (m)<br>
+дорожное происшествие accident (m) de route<br>
+врезаться (о машине) percuter contre …<br>
+разбиться s'écraser (vp)<br>
+повреждение dégât (m)<br>
+целый (невредимый) intact (adj)<br>
+авария, поломка panne (f)<br>
+сломаться tomber en panne<br>
+буксировочный трос corde (f) de remorquage<br>
+прокол crevaison (f)<br>
+спустить (о колесе) crever (vi)<br>
+накачивать (шину) gonfler (vt)<br>
+давление pression (f)<br>
+проверить vérifier (vt)<br>
+ремонт réparation (f)<br>
+автосервис garage (m)<br>
+запчасть pièce (f) détachée<br>
+деталь pièce (f)<br>
+болт boulon (m)<br>
+винт vis (f)<br>
+гайка écrou (m)<br>
+шайба rondelle (f)<br>
+подшипник palier (m)<br>
+трубка tuyau (m)<br>
+прокладка joint (m)<br>
+провод fil (m)<br>
+домкрат cric (m)<br>
+гаечный ключ clé (f) de serrage<br>
+молоток marteau (m)<br>
+насос pompe (f)<br>
+отвёртка tournevis (m)<br>
+огнетушитель extincteur (m)<br>
+аварийный треугольник triangle (m) de signalisation<br>
+глохнуть (о моторе) caler (vi)<br>
+быть сломанным être en panne<br>
+перегреться surchauffer (vi)<br>
+засориться se boucher (vp)<br>
+замёрзнуть geler (vi)<br>
+лопнуть éclater (vi) (tuyau, etc.)<br>
+давление pression (f)<br>
+уровень (напр. масла) niveau (m)<br>
+слабый (о ремне и т.п.) lâche (adj)<br>
+вмятина fosse (f)<br>
+стук (шум) bruit (m)<br>
+трещина fissure (f)<br>
+царапина égratignure (f)<br>
+<br>
+<span id="s179">179. Автомобиль. Дорога</span><br>
+дорога route (f)<br>
+автомагистраль grande route (f)<br>
+шоссе autoroute (f)<br>
+направление direction (f)<br>
+расстояние distance (f)<br>
+мост pont (m)<br>
+паркинг, парковка parking (m)<br>
+площадь place (f)<br>
+развязка échangeur (m)<br>
+тоннель tunnel (m)<br>
+автозаправка station-service (f)<br>
+автостоянка parking (m)<br>
+бензоколонка poste (m) d'essence<br>
+автосервис garage (m)<br>
+заправить (машину) se ravitailler (vp)<br>
+топливо, горючее carburant (m)<br>
+канистра jerrycan (m)<br>
+асфальт asphalte (m)<br>
+разметка marquage (m)<br>
+бордюр bordure (f)<br>
+ограждение barrière (f) de sécurité<br>
+кювет fossé (m)<br>
+обочина bas-côté (m)<br>
+столб réverbère (m)<br>
+вести (автомобиль) conduire (vt)<br>
+поворачивать tourner (vi)<br>
+разворачиваться faire un demi-tour<br>
+задний ход marche (f) arrière<br>
+сигналить (авто) klaxonner (vi)<br>
+звуковой сигнал coup (m) de klaxon<br>
+застрять s'embourber (vp)<br>
+буксовать déraper (vi)<br>
+глушить (мотор) couper (vt)<br>
+скорость vitesse (f)<br>
+превысить скорость dépasser la vitesse<br>
+штрафовать mettre une amende à qn<br>
+светофор feux (m pl) de circulation<br>
+права водительские permis (m) de conduire<br>
+переезд passage (m) à niveau<br>
+перекрёсток carrefour (m)<br>
+пешеходный переход passage (m) piéton<br>
+поворот (место на дороге) virage (m)<br>
+пешеходная зона zone (f) piétonne<br>
